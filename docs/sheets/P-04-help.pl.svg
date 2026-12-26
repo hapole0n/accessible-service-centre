@@ -286,6 +286,7 @@
 <path d="M54.67 212 L54.67 201.33" fill="none" stroke="#007a7a" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="80" y="192" width="7.33" height="8" rx="1.6" fill="#ffffff" stroke="#9aa0a7" stroke-width="0.16"/>
 <circle cx="83.27" cy="196" r="2" fill="#ffffff" stroke="#9aa0a7" stroke-width="0.12"/>
+<text x="176" y="163.73" font-size="2.1" fill="#1450b4" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="0.59" stroke-linejoin="round" paint-order="stroke">biletomat</text>
 <rect x="76.67" y="52.3" width="21.33" height="1" fill="#10141c"/>
 <rect x="190" y="116.3" width="10.67" height="1" fill="#00205b"/>
 <rect x="221.33" y="116.3" width="10.67" height="1" fill="#00205b"/>

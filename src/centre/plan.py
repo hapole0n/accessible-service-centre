@@ -258,6 +258,9 @@ class Plan:
             self.s.line(self.pts(line), stroke=GREEN, sw=0.7, dash="3 1.4", op=0.85)
 
     def signs(self):
+        for f in self.d.furniture:
+            if f["id"] == "ticket machine":
+                self.s.text(self.x((f["x0"] + f["x1"]) / 2), self.y(f["y1"] + 0.22), self.t("ticket machine", "biletomat"), 2.1, True, BLUE, "middle", halo="#ffffff")
         for q in self.d.raw["signs"]:
             if q["id"] == "tactile plan":
                 self.s.text(self.x(10.65), self.y(1.72) + 1.9, self.t("tactile plan", "plan dotykowy"), 2.1, True, TEAL, "middle", halo="#ffffff")

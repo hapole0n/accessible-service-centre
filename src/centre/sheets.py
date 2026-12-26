@@ -129,11 +129,11 @@ def base(d, lang):
     p.rooms()
     p.dimensions()
     q.legend([("-", TEAL, 0, q.t("way without a step, at least 0.90 m wide", "droga bez progu, szerokość min. 0,90 m")), ("#", "#e8cf73", 0, q.t("tactile line and warning field", "ścieżka dotykowa i pole uwagi")),
-              ("#", "#f3dfbf", 0, q.t("accessible desk, top at 0.76 m", "stanowisko dostępne, blat 0,76 m")), ("#", "#00205b", 0, q.t("sign or display", "tablica lub wyświetlacz"))])
+              ("#", "#f3dfbf", 0, q.t("accessible desk, top at 0.76 m", "stanowisko dostępne, blat 0,76 m")), ("#", "#00205b", 0, q.t("sign or display", "tablica lub wyświetlacz")), ("#", BLUE, 0, q.t("side of the ticket machine with the screen", "strona biletomatu z ekranem"))])
     r = checks.run(d)
     q.notes([q.t("All dimensions in metres. The three small rooms are where they were in June.", "Wymiary w metrach. Trzy małe pomieszczenia są tam, gdzie w czerwcu."),
              q.t("21 chairs and 3 places for wheelchairs of 0.90 x 1.40 m, each with a socket for charging.", "21 krzeseł i 3 miejsca na wózki 0,90 x 1,40 m, każde z gniazdem do ładowania."),
-             q.t("Desk 3 has a top at 1.05 m for people who prefer to stand.", "Stanowisko 3 ma blat na 1,05 m dla osób, które wolą stać.")], y=80)
+             q.t("Desk 3 has a top at 1.05 m for people who prefer to stand.", "Stanowisko 3 ma blat na 1,05 m dla osób, które wolą stać.")], y=86)
     rows = [[q.t("Checked by the program", "Sprawdzone programem"), q.t("Limit", "Granica"), q.t("Value", "Wartość"), ""]]
     for c in checks.CHECKS[:11]:
         rows.append([c.en if lang == "en" else c.pl, c.limit if lang == "en" else c.limit.replace(".", ","), checks.shown(r[c.id]["value"], c.unit, lang), q.t("ok", "ok") if r[c.id]["ok"] else q.t("open", "otwarte")])

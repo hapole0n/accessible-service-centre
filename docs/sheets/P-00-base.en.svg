@@ -293,6 +293,7 @@
 <g transform="translate(128 81.33) rotate(-90) scale(13.33)" fill="none" stroke="#007a7a" stroke-width="0.035" stroke-linejoin="round" stroke-linecap="round"><rect x="-0.35" y="-0.33" width="0.62" height="0.08" rx="0.04"/><rect x="-0.35" y="0.25" width="0.62" height="0.08" rx="0.04"/><rect x="-0.3" y="-0.22" width="0.5" height="0.44" rx="0.06" fill="#ffffff"/><path d="M0.2 -0.14H0.6 M0.2 0.14H0.6 M0.6 -0.2V-0.04 M0.6 0.04V0.2"/><ellipse cx="-0.08" cy="0" rx="0.13" ry="0.27" fill="#ffffff"/><circle cx="-0.03" cy="0" r="0.115" fill="#007a7a"/></g>
 <circle cx="154" cy="145.33" r="10" fill="none" stroke="#007a7a" stroke-width="0.3" stroke-dasharray="1.6 0.9"/>
 <text x="155.5" y="143.83" font-size="2.4" fill="#007a7a" stroke="#ffffff" stroke-width="0.67" stroke-linejoin="round" paint-order="stroke">Ø 1.50</text>
+<text x="176" y="163.73" font-size="2.1" fill="#1450b4" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="0.59" stroke-linejoin="round" paint-order="stroke">ticket machine</text>
 <rect x="76.67" y="52.3" width="21.33" height="1" fill="#10141c"/>
 <rect x="190" y="116.3" width="10.67" height="1" fill="#00205b"/>
 <rect x="221.33" y="116.3" width="10.67" height="1" fill="#00205b"/>
@@ -379,16 +380,18 @@
 <text x="333" y="57.9" font-size="2.7" fill="#1f2328">accessible desk, top at 0.76 m</text>
 <rect x="322" y="62" width="8" height="4" fill="#00205b"/>
 <text x="333" y="64.9" font-size="2.7" fill="#1f2328">sign or display</text>
-<text x="322" y="80" font-size="3.4" fill="#1f2328" font-weight="bold">Notes</text>
-<rect x="322" y="84.4" width="1.1" height="1.1" fill="#007a7a"/>
-<text x="325" y="86" font-size="2.7" fill="#1f2328">All dimensions in metres. The three small rooms</text>
-<text x="325" y="90.1" font-size="2.7" fill="#1f2328">are where they were in June.</text>
-<rect x="322" y="94" width="1.1" height="1.1" fill="#007a7a"/>
-<text x="325" y="95.6" font-size="2.7" fill="#1f2328">21 chairs and 3 places for wheelchairs of 0.90 x</text>
-<text x="325" y="99.7" font-size="2.7" fill="#1f2328">1.40 m, each with a socket for charging.</text>
-<rect x="322" y="103.6" width="1.1" height="1.1" fill="#007a7a"/>
-<text x="325" y="105.2" font-size="2.7" fill="#1f2328">Desk 3 has a top at 1.05 m for people who prefer</text>
-<text x="325" y="109.3" font-size="2.7" fill="#1f2328">to stand.</text>
+<rect x="322" y="69" width="8" height="4" fill="#1450b4"/>
+<text x="333" y="71.9" font-size="2.7" fill="#1f2328">side of the ticket machine with the screen</text>
+<text x="322" y="86" font-size="3.4" fill="#1f2328" font-weight="bold">Notes</text>
+<rect x="322" y="90.4" width="1.1" height="1.1" fill="#007a7a"/>
+<text x="325" y="92" font-size="2.7" fill="#1f2328">All dimensions in metres. The three small rooms</text>
+<text x="325" y="96.1" font-size="2.7" fill="#1f2328">are where they were in June.</text>
+<rect x="322" y="100" width="1.1" height="1.1" fill="#007a7a"/>
+<text x="325" y="101.6" font-size="2.7" fill="#1f2328">21 chairs and 3 places for wheelchairs of 0.90 x</text>
+<text x="325" y="105.7" font-size="2.7" fill="#1f2328">1.40 m, each with a socket for charging.</text>
+<rect x="322" y="109.6" width="1.1" height="1.1" fill="#007a7a"/>
+<text x="325" y="111.2" font-size="2.7" fill="#1f2328">Desk 3 has a top at 1.05 m for people who prefer</text>
+<text x="325" y="115.3" font-size="2.7" fill="#1f2328">to stand.</text>
 <rect x="34" y="235.1" width="174" height="4.2" fill="#e7efef"/>
 <text x="35" y="238" font-size="2.4" fill="#1f2328" font-weight="bold">Checked by the program</text>
 <text x="153" y="238" font-size="2.4" fill="#1f2328" font-weight="bold">Limit</text>
