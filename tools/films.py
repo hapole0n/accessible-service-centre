@@ -247,7 +247,7 @@ def loop_film():
         frames.append(s.gotowa())
         ms.append(110)
         still.append(z)
-    print("loop", zapisz(frames, ASSETS / "loop.webp", ms, quality=80))
+    print("loop", zapisz(frames, ASSETS / "loop.webp", ms, quality=84, kmin=2, kmax=3))
     return frames, ms
 
 
@@ -305,7 +305,7 @@ def light_film():
         frames.append(s.gotowa())
         ms.append(140 if i else 500)
     ms[-1] = 3500
-    print("light", zapisz(frames, ASSETS / "light.webp", ms, quality=82), value)
+    print("light", zapisz(frames, ASSETS / "light.webp", ms, quality=84, kmin=2, kmax=3), value)
     return frames, ms
 
 
