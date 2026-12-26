@@ -551,6 +551,7 @@ def main():
     out = Path(sys.argv[2])
     w = int(sys.argv[3]) if len(sys.argv) > 3 else 1600
     if sys.argv[1] == "still":
+        out.parent.mkdir(parents=True, exist_ok=True)
         picture(d, w, w * 9 // 16, visitor=(12.1, 6.2, math.pi / 2), spp=8, rays=2).save(out, **({"quality": 92} if out.suffix == ".jpg" else {}))
         return
     out.mkdir(parents=True, exist_ok=True)
