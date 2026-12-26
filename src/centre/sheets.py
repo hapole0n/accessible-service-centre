@@ -241,7 +241,7 @@ def help_sheet(d, lang):
     end = q.legend([*q.codes("PR", "LC", "RS", "LA", "CP", "VD", "OD", "EZ", "M", "ZS", "LP"), ("-", TEAL, 0, q.t("wire of the loop, in the floor", "przewód pętli, w podłodze"))])
     v = checks.loop_levels(d)
     q.notes([q.t("The cord in the toilet ends 0.10 m above the floor: a person who has fallen reaches it.", "Linka w WC kończy się 0,10 m nad podłogą: sięgnie do niej osoba, która upadła."),
-             q.t("The call is shown above the door of the toilet and on the wall behind the desks, with light and sound.", "Wezwanie widać nad drzwiami WC i na ścianie za stanowiskami, światło i dźwięk."),
+             q.t("The call is shown above the door of the toilet and on the wall beside the desks, with light and sound.", "Wezwanie widać nad drzwiami WC i na ścianie obok stanowisk, światło i dźwięk."),
              q.t(f"Loop: 2 turns, {v['current']:.1f} A give 0.4 A/m at a head 1.20 m above the floor.", f"Pętla: 2 zwoje, {v['current']:.1f} A daje 0,4 A/m przy głowie 1,20 m nad podłogą.".replace("1.5 A", "1,5 A")),
              q.t("Call system and door have a buffered supply.", "System przyzywowy i drzwi mają zasilanie buforowe.")], y=end + 8)
     rows = [[q.t("Sign", "Tablica"), q.t("Letter mm", "Litera mm"), q.t("Read from m", "Odległość m"), q.t("Eyesight needed", "Potrzebna ostrość"), q.t("Contrast", "Kontrast")]]
