@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: Please cite this repository when you use the design or the checks.
+title: "accessible-service-centre: electrical installations of a service centre that everybody can use, a study design"
+type: software
+authors:
+  - given-names: Oleh
+    family-names: Kropyva
+version: 1.0.0
+date-released: "2026-12-26"
+license: MIT
+repository-code: https://github.com/hapole0n/accessible-service-centre
