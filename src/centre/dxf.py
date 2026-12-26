@@ -17,18 +17,35 @@ def _rect(msp, r: Rect, layer: str):
     msp.add_lwpolyline([(r.x0, r.y0), (r.x1, r.y0), (r.x1, r.y1), (r.x0, r.y1)], close=True, dxfattribs={"layer": layer})
 
 
+def wall_pieces(design: Design) -> list[Rect]:
+    """All walls as rectangles, with gaps where the doors are."""
+    t, h = 0.30, WALL / 2
+    w, d = design.w, design.d
+    whole = [("h", 0.0, Rect(-t, -t, w + t, 0)), ("h", None, Rect(-t, d, w + t, d + t)), ("v", None, Rect(-t, 0, 0, d)), ("v", None, Rect(w, 0, w + t, d))]
+    for r in design.rooms.values():
+        if r.x0 > 0:
+            whole.append(("v", r.x0, Rect(r.x0 - h, 0, r.x0 + h, r.y1 - h)))
+        if r.x1 < w and not any(o.x0 == r.x1 for o in design.rooms.values()):
+            whole.append(("v", r.x1, Rect(r.x1 - h, 0, r.x1 + h, r.y1 - h)))
+        whole.append(("h", r.y1, Rect(r.x0 - h if r.x0 else 0, r.y1 - h, r.x1 + h if r.x1 < w else w, r.y1 + h)))
+    out = []
+    for kind, at, r in whole:
+        lo, hi = (r.x0, r.x1) if kind == "h" else (r.y0, r.y1)
+        for q in sorted((q for q in design.doors if q["wall"] == kind and q["at"] == at and lo < q["from"] < hi), key=lambda q: q["from"]):
+            out.append(Rect(lo, r.y0, q["from"], r.y1) if kind == "h" else Rect(r.x0, lo, r.x1, q["from"]))
+            lo = q["to"]
+        out.append(Rect(lo, r.y0, hi, r.y1) if kind == "h" else Rect(r.x0, lo, r.x1, hi))
+    return out
+
+
 def write(design: Design, path: Path, lang: str = "en") -> Path:
     doc = ezdxf.new("R2010", setup=True)
     doc.header["$INSUNITS"] = 6      # metres
     for name, colour in LAYERS.items():
         doc.layers.add(name, color=colour)
     msp = doc.modelspace()
-    t = 0.30
-    _rect(msp, Rect(0, 0, design.w, design.d), "A-WALL")
-    _rect(msp, Rect(-t, -t, design.w + t, design.d + t), "A-WALL")
-    for r in design.rooms.values():
-        _rect(msp, Rect(max(r.x0 - WALL / 2, 0), 0, min(r.x1 + WALL / 2, design.w), r.y1 + WALL / 2), "A-WALL")
-        _rect(msp, Rect(r.x0 + WALL / 2 if r.x0 else 0, 0, r.x1 - WALL / 2 if r.x1 < design.w else r.x1, r.y1 - WALL / 2), "A-WALL")
+    for r in wall_pieces(design):
+        _rect(msp, r, "A-WALL")
     for q in design.doors:
         a, b, at, w = q["from"], q["to"], q["at"], q["to"] - q["from"]
         if q["kind"] != "swing":

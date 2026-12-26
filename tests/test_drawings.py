@@ -39,8 +39,18 @@ def test_dxf_opens_and_has_the_room(tmp_path):
     doc = ezdxf.readfile(dxf.write(load(DECEMBER), tmp_path / "a.dxf"))
     assert not doc.audit().errors
     msp = doc.modelspace()
-    walls = [e for e in msp.query('LWPOLYLINE[layer=="A-WALL"]')]
-    assert {(round(p[0], 2), round(p[1], 2)) for p in walls[0].get_points()} == {(0, 0), (18, 0), (18, 12), (0, 12)}
+    corners = [p for e in msp.query('LWPOLYLINE[layer=="A-WALL"]') for p in e.get_points("xy")]
+    assert (min(x for x, _ in corners), max(y for _, y in corners)) == pytest.approx((-0.3, 12.3))
     assert len(msp.query('CIRCLE[layer=="T-CALL"]')) == 8
     assert doc.header["$INSUNITS"] == 6
     assert len(SHEETS) == 7
+
+
+def test_walls_have_gaps_exactly_at_the_doors():
+    d = load(DECEMBER)
+    pieces = dxf.wall_pieces(d)
+    for q in d.doors:
+        for along, open_ in ((q["from"] - 0.05, False), ((q["from"] + q["to"]) / 2, True), (q["to"] + 0.05, False)):
+            at = q["at"] - (0.1 if q["room"] == "hall" else 0)
+            x, y = (along, at) if q["wall"] == "h" else (at, along)
+            assert any(r.contains(x, y) for r in pieces) is not open_, (q["id"], along)
