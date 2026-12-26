@@ -1,0 +1,655 @@
+{
+ "checks": {
+  "way_desk": {
+   "requirement": "Way from the entrance to the accessible desk, width",
+   "limit": ">= 0.90 m",
+   "source": "law: WT § 237",
+   "june": {
+    "value": 1.81,
+    "ok": true
+   },
+   "december": {
+    "value": 1.81,
+    "ok": true
+   }
+  },
+  "route_end": {
+   "requirement": "Drawn route ends at the accessible desk, distance",
+   "limit": "<= 0.75 m",
+   "source": "own",
+   "june": {
+    "value": 2.53,
+    "ok": false
+   },
+   "december": {
+    "value": 0.05,
+    "ok": true
+   }
+  },
+  "rows": {
+   "requirement": "Free width between two rows of seats",
+   "limit": ">= 0.90 m",
+   "source": "law: WT § 237",
+   "june": {
+    "value": 0.72,
+    "ok": false
+   },
+   "december": {
+    "value": 1.15,
+    "ok": true
+   }
+  },
+  "circle_desk": {
+   "requirement": "Turning circle in front of the accessible desk",
+   "limit": ">= 1.50 m",
+   "source": "report: section 3",
+   "june": {
+    "value": 2.94,
+    "ok": true
+   },
+   "december": {
+    "value": 3.5,
+    "ok": true
+   }
+  },
+  "places": {
+   "requirement": "Places for wheelchairs that touch a chair, each other or the turning circle",
+   "limit": "0",
+   "source": "own",
+   "june": {
+    "value": "2 / 2",
+    "ok": false
+   },
+   "december": {
+    "value": "0 / 3",
+    "ok": true
+   }
+  },
+  "staff": {
+   "requirement": "Depth for the clerk behind the accessible desk",
+   "limit": ">= 0.90 m",
+   "source": "own",
+   "june": {
+    "value": 0.2,
+    "ok": false
+   },
+   "december": {
+    "value": 3.8,
+    "ok": true
+   }
+  },
+  "door_entrance": {
+   "requirement": "Entrance, clear width",
+   "limit": ">= 0.90 m",
+   "source": "law: WT § 62",
+   "june": {
+    "value": null,
+    "ok": false
+   },
+   "december": {
+    "value": 1.8,
+    "ok": true
+   }
+  },
+  "door_wc": {
+   "requirement": "Door of the toilet, clear width",
+   "limit": ">= 0.80 m",
+   "source": "law: WT § 79",
+   "june": {
+    "value": null,
+    "ok": false
+   },
+   "december": {
+    "value": 0.95,
+    "ok": true
+   }
+  },
+  "way_wc": {
+   "requirement": "Way from the entrance into the toilet, width",
+   "limit": ">= 0.90 m",
+   "source": "law: WT § 237",
+   "june": {
+    "value": null,
+    "ok": false
+   },
+   "december": {
+    "value": 0.94,
+    "ok": true
+   }
+  },
+  "way_consult": {
+   "requirement": "Way from the entrance into the consultation room, width",
+   "limit": ">= 0.90 m",
+   "source": "law: WT § 237",
+   "june": {
+    "value": null,
+    "ok": false
+   },
+   "december": {
+    "value": 0.94,
+    "ok": true
+   }
+  },
+  "wc_space": {
+   "requirement": "Free circle in the toilet beside the bowl and the basin",
+   "limit": ">= 1.50 m",
+   "source": "law: WT § 86",
+   "june": {
+    "value": null,
+    "ok": false
+   },
+   "december": {
+    "value": 2.51,
+    "ok": true
+   }
+  },
+  "desk_top": {
+   "requirement": "Accessible desk, height of the top",
+   "limit": "<= 0.80 m",
+   "source": "tbc",
+   "june": {
+    "value": null,
+    "ok": false
+   },
+   "december": {
+    "value": 0.76,
+    "ok": true
+   }
+  },
+  "desk_knee": {
+   "requirement": "Accessible desk, free height for the knees",
+   "limit": ">= 0.70 m",
+   "source": "tbc",
+   "june": {
+    "value": null,
+    "ok": false
+   },
+   "december": {
+    "value": 0.7,
+    "ok": true
+   }
+  },
+  "controls": {
+   "requirement": "Heights of everything that is pressed",
+   "limit": "0.80 - 1.10 m",
+   "source": "tbc",
+   "june": {
+    "value": "0.90 - 1.20",
+    "ok": false
+   },
+   "december": {
+    "value": "0.95 - 1.10",
+    "ok": true
+   }
+  },
+  "off_wall": {
+   "requirement": "Wall socket farthest from a wall",
+   "limit": "<= 0.75 m",
+   "source": "own",
+   "june": {
+    "value": 3.0,
+    "ok": false
+   },
+   "december": {
+    "value": 0.0,
+    "ok": true
+   }
+  },
+  "wc_sockets": {
+   "requirement": "Ordinary sockets in the toilet",
+   "limit": "0",
+   "source": "report: section 6.1",
+   "june": {
+    "value": 2,
+    "ok": false
+   },
+   "december": {
+    "value": 0,
+    "ok": true
+   }
+  },
+  "drop": {
+   "requirement": "Largest voltage drop",
+   "limit": "<= 3 / 5 %",
+   "source": "standard: PN-HD 60364-5-52, annex G",
+   "june": {
+    "value": null,
+    "ok": false
+   },
+   "december": {
+    "value": 0.94,
+    "ok": true
+   }
+  },
+  "wc_alarm": {
+   "requirement": "Button, cord and reset in the toilet",
+   "limit": "3 / 3",
+   "source": "report: section 6.4",
+   "june": {
+    "value": "2 / 3",
+    "ok": false
+   },
+   "december": {
+    "value": "3 / 3",
+    "ok": true
+   }
+  },
+  "exits": {
+   "requirement": "Exit signs whose arrow leads to the door",
+   "limit": "all",
+   "source": "report: section 6.3",
+   "june": {
+    "value": "4 / 6",
+    "ok": false
+   },
+   "december": {
+    "value": "7 / 7",
+    "ok": true
+   }
+  },
+  "escape_walls": {
+   "requirement": "Escape lines that go through a wall, crossings",
+   "limit": "0",
+   "source": "own",
+   "june": {
+    "value": 3,
+    "ok": false
+   },
+   "december": {
+    "value": 0,
+    "ok": true
+   }
+  },
+  "escape_light": {
+   "requirement": "Emergency light on the escape line, lowest",
+   "limit": ">= 1 lx",
+   "source": "standard: EN 1838",
+   "june": {
+    "value": 3.4,
+    "ok": true
+   },
+   "december": {
+    "value": 4.9,
+    "ok": true
+   }
+  },
+  "open_light": {
+   "requirement": "Emergency light in the open area, lowest",
+   "limit": ">= 0.5 lx",
+   "source": "standard: EN 1838",
+   "june": {
+    "value": 1.6,
+    "ok": true
+   },
+   "december": {
+    "value": 2.0,
+    "ok": true
+   }
+  },
+  "light_desks": {
+   "requirement": "Light on the darkest desk",
+   "limit": ">= 500 lx",
+   "source": "standard: EN 12464-1",
+   "june": {
+    "value": 410,
+    "ok": false
+   },
+   "december": {
+    "value": 542,
+    "ok": true
+   }
+  },
+  "uniform": {
+   "requirement": "Uniformity on the desks",
+   "limit": ">= 0.60",
+   "source": "standard: EN 12464-1",
+   "june": {
+    "value": 0.82,
+    "ok": true
+   },
+   "december": {
+    "value": 0.84,
+    "ok": true
+   }
+  },
+  "light_waiting": {
+   "requirement": "Light in the waiting area",
+   "limit": ">= 200 lx",
+   "source": "standard: EN 12464-1",
+   "june": {
+    "value": 234,
+    "ok": true
+   },
+   "december": {
+    "value": 259,
+    "ok": true
+   }
+  },
+  "light_entrance": {
+   "requirement": "Light between the entrance and the hall",
+   "limit": ">= 200 lx",
+   "source": "report: table 2",
+   "june": {
+    "value": 97,
+    "ok": false
+   },
+   "december": {
+    "value": 277,
+    "ok": true
+   }
+  },
+  "light_wc": {
+   "requirement": "Light in the toilet",
+   "limit": ">= 200 lx",
+   "source": "standard: EN 12464-1",
+   "june": {
+    "value": 108,
+    "ok": false
+   },
+   "december": {
+    "value": 204,
+    "ok": true
+   }
+  },
+  "light_table": {
+   "requirement": "Light on the table of the consultation room",
+   "limit": ">= 500 lx",
+   "source": "standard: EN 12464-1",
+   "june": {
+    "value": 175,
+    "ok": false
+   },
+   "december": {
+    "value": 581,
+    "ok": true
+   }
+  },
+  "loop_seat": {
+   "requirement": "Loop: largest deviation around the head of the seated visitor",
+   "limit": "<= 3 dB",
+   "source": "standard: EN 60118-4",
+   "june": {
+    "value": 6.5,
+    "ok": false
+   },
+   "december": {
+    "value": 1.1,
+    "ok": true
+   }
+  },
+  "loop_stand": {
+   "requirement": "Loop: level for a standing visitor",
+   "limit": "-3 to 3 dB",
+   "source": "standard: EN 60118-4",
+   "june": {
+    "value": -3.7,
+    "ok": false
+   },
+   "december": {
+    "value": -5.9,
+    "ok": false
+   }
+  },
+  "loop_neighbour": {
+   "requirement": "Loop: level at the next desk",
+   "limit": "<= -20 dB",
+   "source": "own",
+   "june": {
+    "value": -4.0,
+    "ok": false
+   },
+   "december": {
+    "value": -30.6,
+    "ok": true
+   }
+  },
+  "contrast": {
+   "requirement": "Contrast of the signs, lowest",
+   "limit": ">= 7 : 1",
+   "source": "own",
+   "june": {
+    "value": null,
+    "ok": false
+   },
+   "december": {
+    "value": 12.8,
+    "ok": true
+   }
+  },
+  "letters": {
+   "requirement": "Eyesight that is enough to read every sign",
+   "limit": "<= 0.10",
+   "source": "own",
+   "june": {
+    "value": null,
+    "ok": false
+   },
+   "december": {
+    "value": 0.06,
+    "ok": true
+   }
+  },
+  "tactile": {
+   "requirement": "Plan, signs and lines that can be felt",
+   "limit": ">= 1",
+   "source": "law: Act on accessibility 2019, art. 6",
+   "june": {
+    "value": null,
+    "ok": false
+   },
+   "december": {
+    "value": 6,
+    "ok": true
+   }
+  },
+  "scale": {
+   "requirement": "Scale of the sheets, written 1:75",
+   "limit": "1:75",
+   "source": "report: section 9",
+   "june": {
+    "value": "1:59",
+    "ok": false
+   },
+   "december": {
+    "value": "1:75",
+    "ok": true
+   }
+  }
+ },
+ "passed": {
+  "june": 6,
+  "december": 34,
+  "of": 35
+ },
+ "loop": {
+  "june": {
+   "current": 5.26,
+   "standing": -3.7,
+   "spread": 6.51,
+   "neighbour": -4.01
+  },
+  "december": {
+   "current": 1.5,
+   "standing": -5.9,
+   "spread": 1.05,
+   "neighbour": -30.56
+  }
+ },
+ "light_power_w": {
+  "june": 498,
+  "december": 738
+ },
+ "light_power_w_per_m2": {
+  "june": 2.3,
+  "december": 3.4
+ },
+ "circuits": [
+  {
+   "id": "F1",
+   "name": [
+    "lighting of the desks and the consultation",
+    "oświetlenie stanowisk i konsultacji"
+   ],
+   "breaker": "B10",
+   "mm2": 1.5,
+   "kind": "light",
+   "points": 11,
+   "power_w": 297,
+   "length_m": 17.9,
+   "current_a": 1.29,
+   "drop_percent": 0.24
+  },
+  {
+   "id": "F2",
+   "name": [
+    "lighting of the hall and the toilet",
+    "oświetlenie sali i WC"
+   ],
+   "breaker": "B10",
+   "mm2": 1.5,
+   "kind": "light",
+   "points": 18,
+   "power_w": 441,
+   "length_m": 15.2,
+   "current_a": 1.92,
+   "drop_percent": 0.3
+  },
+  {
+   "id": "F3",
+   "name": [
+    "emergency lighting and exit signs",
+    "oświetlenie awaryjne i znaki"
+   ],
+   "breaker": "B10",
+   "mm2": 1.5,
+   "kind": "light",
+   "points": 26,
+   "power_w": 104,
+   "length_m": 17.9,
+   "current_a": 0.45,
+   "drop_percent": 0.08
+  },
+  {
+   "id": "F4",
+   "name": [
+    "sockets of the hall",
+    "gniazda w sali"
+   ],
+   "breaker": "B16",
+   "mm2": 2.5,
+   "kind": "other",
+   "points": 11,
+   "power_w": 1550,
+   "length_m": 22.6,
+   "current_a": 6.74,
+   "drop_percent": 0.94
+  },
+  {
+   "id": "F5",
+   "name": [
+    "desks and the loop amplifier",
+    "stanowiska i wzmacniacz pętli"
+   ],
+   "breaker": "B16",
+   "mm2": 2.5,
+   "kind": "other",
+   "points": 4,
+   "power_w": 1410,
+   "length_m": 19.9,
+   "current_a": 6.13,
+   "drop_percent": 0.76
+  },
+  {
+   "id": "F6",
+   "name": [
+    "sockets of the small rooms",
+    "gniazda w pomieszczeniach"
+   ],
+   "breaker": "B16",
+   "mm2": 2.5,
+   "kind": "other",
+   "points": 5,
+   "power_w": 1500,
+   "length_m": 16.1,
+   "current_a": 6.52,
+   "drop_percent": 0.65
+  },
+  {
+   "id": "F7",
+   "name": [
+    "call system 24 V",
+    "system przyzywowy 24 V"
+   ],
+   "breaker": "B10",
+   "mm2": 1.5,
+   "kind": "other",
+   "points": 8,
+   "power_w": 40,
+   "length_m": 18.7,
+   "current_a": 0.17,
+   "drop_percent": 0.03
+  },
+  {
+   "id": "F8",
+   "name": [
+    "ticket machine and display",
+    "biletomat i wyświetlacz"
+   ],
+   "breaker": "B16",
+   "mm2": 2.5,
+   "kind": "other",
+   "points": 2,
+   "power_w": 350,
+   "length_m": 15.7,
+   "current_a": 1.52,
+   "drop_percent": 0.15
+  },
+  {
+   "id": "F9",
+   "name": [
+    "entrance door and video intercom",
+    "drzwi wejściowe i wideodomofon"
+   ],
+   "breaker": "B16",
+   "mm2": 2.5,
+   "kind": "other",
+   "points": 5,
+   "power_w": 210,
+   "length_m": 15.2,
+   "current_a": 0.91,
+   "drop_percent": 0.09
+  }
+ ],
+ "bill_of_materials": {
+  "AW": 19,
+  "C": 5,
+  "CP": 1,
+  "EW": 7,
+  "EZ": 1,
+  "G": 11,
+  "GD": 1,
+  "GF": 4,
+  "GK": 1,
+  "GW": 3,
+  "IP": 1,
+  "L1": 15,
+  "L2": 11,
+  "L3": 3,
+  "LA": 2,
+  "LC": 1,
+  "LP": 1,
+  "M": 1,
+  "OD": 1,
+  "PR": 3,
+  "RG": 1,
+  "RS": 1,
+  "S": 3,
+  "SIGN": 7,
+  "VD": 1,
+  "ZS": 1
+ },
+ "chairs": {
+  "june": 20,
+  "december": 21
+ }
+}
