@@ -51,7 +51,7 @@ Plik pisze `centre results`. Czerwiec spełnia 6 z 35, grudzień 34 z 35.
 
 | Wymaganie | Granica | Czerwiec 2026 | Grudzień 2026 | Co się zmieniło | Źródło |
 |---|---|---|---|---|---|
-| Znaki, których strzałka prowadzi do drzwi | wszystkie  | 4 / 6, **nie** | 7 / 7, tak | Każdy znak ma stronę, w którą patrzy, a test idzie za strzałką | raport: rozdział 6.3 |
+| Znaki, których strzałka prowadzi do drzwi | wszystkie  | 4 / 6, **nie** | 7 / 7, tak | Przy każdym znaku jest zapisane, w którą stronę jest zwrócony, a test idzie za strzałką | raport: rozdział 6.3 |
 | Linie ewakuacji przechodzące przez ścianę, przecięcia | 0  | 3, **nie** | 0, tak | Linie prowadzą przez drzwi | własna |
 | Światło awaryjne na osi drogi, najmniejsze | ≥ 1 lx | 3,4 lx, tak | 4,9 lx, tak |  | norma: EN 1838 |
 | Światło awaryjne w strefie otwartej, najmniejsze | ≥ 0,5 lx | 1,6 lx, tak | 2 lx, tak |  | norma: EN 1838 |

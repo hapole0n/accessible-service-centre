@@ -27,7 +27,7 @@ Film 3D jest policzony z tego samego pliku co rysunki, ze światłem opraw z pro
 | 3 | 0,20 m między dwoma rzędami biurek, nikt tam nie usiądzie | 3,80 m za stanowiskiem |
 | 4 | Narysowana trasa kończy się przy stanowisku 1, a dostępne jest stanowisko 2 | Stanowisko dostępne jest najbliższe i tam kończy się trasa |
 | 5 | Pętla obejmuje też miejsce następnej osoby, sygnał jest tam słabszy tylko o 4 dB | Przy sąsiednim stanowisku sygnał jest słabszy o 31 dB |
-| 6 | Strzałki czytane jak znaki na ścianie: 4 z 6 prowadzą do drzwi, czytane jak kierunki na rzucie: 2 z 6 | 7 z 7, każdy znak ma stronę, w którą patrzy |
+| 6 | Strzałki czytane jak znaki na ścianie: 4 z 6 prowadzą do drzwi, czytane jak kierunki na rzucie: 2 z 6 | 7 z 7, przy każdym znaku jest zapisane, w którą stronę jest zwrócony |
 | 7 | Gniazdo ścienne na środku sali, 3 m od najbliższej ściany | Każde gniazdo ścienne jest na ścianie |
 | 8 | Dwa miejsca dla wózków zachodzą na siebie i na pole manewrowe | Trzy miejsca 0,90 x 1,40 m z gniazdem do ładowania |
 

@@ -27,7 +27,7 @@ The 3D film is calculated from the same file as the drawings, with the light of 
 | 3 | 0.20 m between the two rows of desks, nobody can sit there | 3.80 m behind the desk |
 | 4 | The drawn way ends at desk 1, the accessible desk is number 2 | The accessible desk is the nearest one, the way ends there |
 | 5 | The loop also covers the place of the next visitor, only 4 dB weaker | 31 dB weaker at the next desk |
-| 6 | Read as signs on a wall, 4 of 6 exit arrows lead to the door, read as directions on the plan, 2 of 6 | 7 of 7, each sign has a side to which it looks |
+| 6 | Read as signs on a wall, 4 of 6 exit arrows lead to the door, read as directions on the plan, 2 of 6 | 7 of 7, the data say for each sign which way it faces |
 | 7 | A wall socket in the middle of the hall, 3 m from the nearest wall | Every wall socket is on a wall |
 | 8 | The two places for wheelchairs overlap each other and the turning circle | Three places of 0.90 x 1.40 m with a socket for charging |
 

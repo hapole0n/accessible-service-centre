@@ -207,9 +207,9 @@
 <text x="333" y="57.9" font-size="2.7" fill="#1f2328">way out</text>
 <text x="322" y="66" font-size="3.4" fill="#1f2328" font-weight="bold">Notes</text>
 <rect x="322" y="70.4" width="1.1" height="1.1" fill="#007a7a"/>
-<text x="325" y="72" font-size="2.7" fill="#1f2328">The signs have a side to which they look. A test</text>
-<text x="325" y="76.1" font-size="2.7" fill="#1f2328">stands in front of each sign, follows its arrow</text>
-<text x="325" y="80.2" font-size="2.7" fill="#1f2328">and has to come nearer to the door.</text>
+<text x="325" y="72" font-size="2.7" fill="#1f2328">The data say for each sign which way it faces. A</text>
+<text x="325" y="76.1" font-size="2.7" fill="#1f2328">test stands in front of each sign, follows its</text>
+<text x="325" y="80.2" font-size="2.7" fill="#1f2328">arrow and has to come nearer to the door.</text>
 <rect x="322" y="84.1" width="1.1" height="1.1" fill="#007a7a"/>
 <text x="325" y="85.7" font-size="2.7" fill="#1f2328">The sliding door opens by itself and stays open</text>
 <text x="325" y="89.8" font-size="2.7" fill="#1f2328">when the power fails. To be checked with the</text>

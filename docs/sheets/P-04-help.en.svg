@@ -408,8 +408,8 @@
 <text x="325" y="180.9" font-size="2.7" fill="#1f2328">The call system runs on the buffered 24 V supply</text>
 <text x="325" y="185" font-size="2.7" fill="#1f2328">ZS, the drive of the door has its own battery.</text>
 <rect x="322" y="188.9" width="1.1" height="1.1" fill="#007a7a"/>
-<text x="325" y="190.5" font-size="2.7" fill="#1f2328">The screen of the ticket machine looks to the</text>
-<text x="325" y="194.6" font-size="2.7" fill="#1f2328">way, a circle of 1.50 m is free in front of it.</text>
+<text x="325" y="190.5" font-size="2.7" fill="#1f2328">The screen of the ticket machine faces the way,</text>
+<text x="325" y="194.6" font-size="2.7" fill="#1f2328">a circle of 1.50 m is free in front of it.</text>
 <rect x="34" y="234.7" width="186" height="4.6" fill="#e7efef"/>
 <text x="35" y="238" font-size="2.5" fill="#1f2328" font-weight="bold">Sign</text>
 <text x="105" y="238" font-size="2.5" fill="#1f2328" font-weight="bold">Letter mm</text>

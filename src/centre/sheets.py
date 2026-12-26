@@ -216,7 +216,7 @@ def escape(d, lang):
     p.exit_signs()
     p.rooms()
     q.legend([("AW", GREEN, 0, NAMES["AW"][lang == "pl"]), ("#", "#0b8a43", 0, q.t("exit sign, the arrow shows where to walk", "znak, strzałka pokazuje, dokąd iść")), ("-", GREEN, 0, q.t("way out", "droga wyjścia"))])
-    q.notes([q.t("The signs have a side to which they look. A test stands in front of each sign, follows its arrow and has to come nearer to the door.", "Znaki mają stronę, w którą patrzą. Test staje przed każdym znakiem, idzie za strzałką i musi zbliżyć się do drzwi."),
+    q.notes([q.t("The data say for each sign which way it faces. A test stands in front of each sign, follows its arrow and has to come nearer to the door.", "Przy każdym znaku jest zapisane, w którą stronę jest zwrócony. Test staje przed każdym znakiem, idzie za strzałką i musi zbliżyć się do drzwi."),
              q.t("The sliding door opens by itself and stays open when the power fails. To be checked with the fire officer.", "Drzwi przesuwne otwierają się same i zostają otwarte przy braku zasilania. Do uzgodnienia z rzeczoznawcą ppoż."),
              q.t("Signs with light: a sign of 0.20 m can be read from 40 m (factor 200 of EN 1838).", "Znaki podświetlane: znak 0,20 m czytelny z 40 m (współczynnik 200 z EN 1838).")], y=66)
     r = checks.run(d)
@@ -244,7 +244,7 @@ def help_sheet(d, lang):
              q.t("The call is shown above the door of the toilet and on the wall beside the desks, with light and sound.", "Wezwanie widać nad drzwiami WC i na ścianie obok stanowisk, światło i dźwięk."),
              q.t(f"Loop: 2 turns, {v['current']:.1f} A give 0.4 A/m at a head 1.20 m above the floor.", f"Pętla: 2 zwoje, {v['current']:.1f} A daje 0,4 A/m przy głowie 1,20 m nad podłogą.".replace("1.5 A", "1,5 A")),
              q.t("The call system runs on the buffered 24 V supply ZS, the drive of the door has its own battery.", "System przyzywowy ma zasilacz buforowy ZS 24 V, napęd drzwi ma własny akumulator."),
-             q.t("The screen of the ticket machine looks to the way, a circle of 1.50 m is free in front of it.", "Ekran biletomatu patrzy na drogę, przed nim jest wolne pole 1,50 m.")], y=end + 8)
+             q.t("The screen of the ticket machine faces the way, a circle of 1.50 m is free in front of it.", "Ekran biletomatu jest zwrócony w stronę drogi, przed nim jest wolne pole 1,50 m.")], y=end + 8)
     rows = [[q.t("Sign", "Tablica"), q.t("Letter mm", "Litera mm"), q.t("Read from m", "Odległość m"), q.t("Eyesight needed", "Potrzebna ostrość"), q.t("Contrast", "Kontrast")]]
     from . import signs
     for z in d.raw["signs"]:

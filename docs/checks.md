@@ -51,7 +51,7 @@ Written by `centre results`. June passes 6 of 35, December 34 of 35.
 
 | Requirement | Limit | June 2026 | December 2026 | What was changed | Source |
 |---|---|---|---|---|---|
-| Exit signs whose arrow leads to the door | all  | 4 / 6, **not passed** | 7 / 7, passed | Every sign has a side to which it looks, a test follows the arrow | report: section 6.3 |
+| Exit signs whose arrow leads to the door | all  | 4 / 6, **not passed** | 7 / 7, passed | The data say for every sign which way it faces, a test follows the arrow | report: section 6.3 |
 | Escape lines that go through a wall, crossings | 0  | 3, **not passed** | 0, passed | The lines go through doors | own |
 | Emergency light on the escape line, lowest | ≥ 1 lx | 3.4 lx, passed | 4.9 lx, passed |  | standard: EN 1838 |
 | Emergency light in the open area, lowest | ≥ 0.5 lx | 1.6 lx, passed | 2 lx, passed |  | standard: EN 1838 |

@@ -407,8 +407,8 @@
 <text x="325" y="176.8" font-size="2.7" fill="#1f2328">System przyzywowy ma zasilacz buforowy ZS 24 V,</text>
 <text x="325" y="180.9" font-size="2.7" fill="#1f2328">napęd drzwi ma własny akumulator.</text>
 <rect x="322" y="184.8" width="1.1" height="1.1" fill="#007a7a"/>
-<text x="325" y="186.4" font-size="2.7" fill="#1f2328">Ekran biletomatu patrzy na drogę, przed nim jest</text>
-<text x="325" y="190.5" font-size="2.7" fill="#1f2328">wolne pole 1,50 m.</text>
+<text x="325" y="186.4" font-size="2.7" fill="#1f2328">Ekran biletomatu jest zwrócony w stronę drogi,</text>
+<text x="325" y="190.5" font-size="2.7" fill="#1f2328">przed nim jest wolne pole 1,50 m.</text>
 <rect x="34" y="234.7" width="186" height="4.6" fill="#e7efef"/>
 <text x="35" y="238" font-size="2.5" fill="#1f2328" font-weight="bold">Tablica</text>
 <text x="105" y="238" font-size="2.5" fill="#1f2328" font-weight="bold">Litera mm</text>

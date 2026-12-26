@@ -304,7 +304,7 @@ CHECKS = [
     Check("wc_alarm", "alarm", "Button, cord and reset in the toilet", "Przycisk, linka i kasownik w WC", "3 / 3", "", "report: section 6.4", wc_alarm,
           "Button beside the bowl, cord down to 0.10 m, reset at the door", "Przycisk przy misce, linka do 0,10 m nad podłogą, kasownik przy drzwiach"),
     Check("exits", "escape", "Exit signs whose arrow leads to the door", "Znaki, których strzałka prowadzi do drzwi", "all", "", "report: section 6.3", exits_face,
-          "Every sign has a side to which it looks, a test follows the arrow", "Każdy znak ma stronę, w którą patrzy, a test idzie za strzałką"),
+          "The data say for every sign which way it faces, a test follows the arrow", "Przy każdym znaku jest zapisane, w którą stronę jest zwrócony, a test idzie za strzałką"),
     Check("escape_walls", "escape", "Escape lines that go through a wall, crossings", "Linie ewakuacji przechodzące przez ścianę, przecięcia", "0", "", "own", escape_walls,
           "The lines go through doors", "Linie prowadzą przez drzwi"),
     Check("escape_light", "escape", "Emergency light on the escape line, lowest", "Światło awaryjne na osi drogi, najmniejsze", ">= 1", "lx", "standard: EN 1838", escape_light),
