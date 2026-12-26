@@ -45,7 +45,7 @@ def table(lang: str) -> str:
     out += ["", ("`law`: Polish regulation, `standard`: European standard, `report`: promise of my report of June, `tbc`: usual value, to be checked in the standard, `own`: my own limit. "
                  "WT is the regulation on the technical conditions for buildings of 2002. I quote the numbers from the text I know: compare them with the version in force before you use them. "
                  "June gave no luminous flux and no current of the loop. Its light is calculated with the lamps of December, its loop with the current that gives 0.4 A/m at the accessible desk.") if not i else
-            ("`law`: polski przepis, `standard`: norma europejska, `report`: obietnica mojego sprawozdania z czerwca, `tbc`: wartość zwyczajowa, do sprawdzenia w normie, `own`: moja własna granica. "
+            ("`prawo`: polski przepis, `norma`: norma europejska, `raport`: obietnica mojego sprawozdania z czerwca, `sprawdzić`: wartość zwyczajowa, do sprawdzenia w normie, `własna`: moja własna granica. "
              "WT to rozporządzenie o warunkach technicznych budynków z 2002 r. Podaję liczby z tekstu, który znam: przed użyciem trzeba je porównać z obowiązującą wersją. "
              "W czerwcu nie podałem strumienia opraw ani prądu pętli. Światło z czerwca jest policzone z oprawami z grudnia, a pętla z prądem, który daje 0,4 A/m przy stanowisku dostępnym.")]
     return "\n".join(out).replace("\n\n\n", "\n\n") + "\n"

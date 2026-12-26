@@ -503,7 +503,7 @@ def look(target, distance, azimuth, elevation):
     return np.array(target) - distance * ahead, right, np.cross(right, ahead), ahead
 
 
-def picture(d: Design, w: int, h: int, visitor=None, door=0.0, call="A 47", loop_level=1.0, view=((8.85, 5.0, 0.3), 34.0, -14.0, 49.0), zoom=.335, spp=4, rays=2, floor=None, seed=1) -> Image.Image:
+def picture(d: Design, w: int, h: int, visitor=None, door=0.0, call="A 47", loop_level=1.0, view=((8.85, 5.0, 0.3), 34.0, -14.0, 49.0), zoom=.352, spp=4, rays=2, floor=None, seed=1) -> Image.Image:
     data = d.raw["luminaire_data"]
     lamps = np.array([(x, y, data[t]["z"], data[t]["flux"]) for t, x, y in d.lamps("L1", "L2", "L3")])
     P, G, lo, hi, T = build(d, visitor, door, call).arrays()
@@ -541,8 +541,8 @@ def frame(i: float) -> dict:
     x, y, yaw = on_line(line, s) if s < length - .45 else (line[-1][0], 6.0 + (s - length + .45) * .55, math.pi / 2)
     door = min(max((i - 4) / 7, 0), 1) * min(max((27 - i) / 7, 0), 1)
     glow = min(max((i - 40) / 8, 0), 1)
-    zoom = .335 - .125 * (lambda q: q * q * (3 - 2 * q))(min(max((i - 14) / 34, 0), 1))
-    f = (.335 - zoom) / .125
+    zoom = .352 - .142 * (lambda q: q * q * (3 - 2 * q))(min(max((i - 14) / 34, 0), 1))
+    f = (.352 - zoom) / .142
     return {"visitor": (x, y, yaw), "door": door, "loop_level": glow, "call": "A 47" if i < 12 else "A 48", "zoom": zoom, "view": ((8.85 + 2.0 * f, 5.0 + .8 * f, .3), 34.0, -14.0 + 4 * f, 49.0 - 3 * f)}
 
 

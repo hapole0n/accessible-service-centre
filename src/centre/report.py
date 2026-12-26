@@ -51,7 +51,7 @@ TEXT = {
                  "Light is calculated with the cosine law and one average value for the reflected part. Glare is not calculated.",
                  "Loads are assumed. Short circuit, impedance of the fault loop and selectivity are not calculated. Metal in the floor changes the field of the loop and is left out.",
                  "Nobody who uses a wheelchair, a white cane or a hearing aid has tried the design. That would be the first step before a real project."],
-        "h_bom": "Bill of materials", "bom": ["Code", "Item", "Pieces"], "h_sheets": "Sheets", "sheets": "The seven sheets follow on A3: plan, sockets, ceiling, way out, call system and loop, wall views, distribution board. Print them at 100 % and the plans are 1:75.",
+        "h_bom": "Bill of materials", "bom": ["Code", "Item", "Pieces"], "h_sheets": "Sheets", "sheets": "The seven sheets are at the end, on A3: plan, sockets, ceiling, way out, call system and loop, wall views, distribution board. Print them at 100 % and the plans are 1:75.",
         "page": "page", "cap": "View into the room without its ceiling, drawn from the data.",
     },
     "pl": {
@@ -61,13 +61,13 @@ TEXT = {
         "what": ["W czerwcu 2026 oddałem koncepcję na przedmiot Projektowanie uniwersalne: centrum obsługi 18 x 12 m z poczekalnią, trzema stanowiskami, pokojem konsultacji, WC dostępnym i pomieszczeniem technicznym, a w nim gniazda, światło, oświetlenie awaryjne, system przyzywowy, pętlę indukcyjną i wideodomofon.",
                  "W grudniu zapisałem tę samą salę jako dane i sprawdziłem ją programem. Projekt z czerwca spełnia {june} z {n} wymagań. Najbardziej widoczny błąd: trzy małe pomieszczenia, w tym WC dostępne, nie mają drzwi na żadnym arkuszu. Poprawiony projekt spełnia {dec} z {n}."],
         "h_res": "Wszystkie sprawdzenia", "cols": ["Wymaganie", "Granica", "Czerwiec", "Grudzień", "Źródło"],
-        "src": "Źródła: <b>law</b> polski przepis (WT: warunki techniczne z 2002 r. ze zmianami), <b>standard</b> numer normy, <b>report</b> to, co obiecywało moje sprawozdanie z czerwca, <b>tbc</b> wartość zwyczajowa, do sprawdzenia w normie, <b>own</b> moja własna granica. W czerwcu nie podałem strumienia opraw, więc oba projekty są policzone z oprawami z grudnia i różnią się tylko ich położeniem.",
+        "src": "Źródła: <b>prawo</b> polski przepis (WT: warunki techniczne z 2002 r. ze zmianami), <b>norma</b> numer normy, <b>raport</b> to, co obiecywało moje sprawozdanie z czerwca, <b>sprawdzić</b> wartość zwyczajowa, do sprawdzenia w normie, <b>własna</b> moja własna granica. W czerwcu nie podałem strumienia opraw, więc oba projekty są policzone z oprawami z grudnia i różnią się tylko ich położeniem.",
         "h_open": "Co jest nadal otwarte",
         "open": ["Pętla jest dobra dla osoby siedzącej. Osoba stojąca słyszy ją o {stand} dB słabiej, poza 3 dB z EN 60118-4. Stanowisko dostępne jest do siedzenia, stanowisko 3 do stania nie ma pętli.",
                  "Światło jest liczone z prawem cosinusa i jedną średnią wartością dla części odbitej. Olśnienie nie jest policzone.",
                  "Moce są założone. Zwarcia, impedancja pętli zwarcia i selektywność nie są policzone. Metal w podłodze zmienia pole pętli i jest pominięty.",
                  "Nikt, kto używa wózka, białej laski albo aparatu słuchowego, nie wypróbował tego projektu. To byłby pierwszy krok przed prawdziwym projektem."],
-        "h_bom": "Zestawienie materiałów", "bom": ["Kod", "Element", "Sztuk"], "h_sheets": "Arkusze", "sheets": "Dalej jest siedem arkuszy A3: rzut, gniazda, sufit, ewakuacja, system przyzywowy i pętla, widoki ścian, rozdzielnica. Wydruk w skali 100 % daje rzuty 1:75.",
+        "h_bom": "Zestawienie materiałów", "bom": ["Kod", "Element", "Sztuk"], "h_sheets": "Arkusze", "sheets": "Na końcu jest siedem arkuszy A3: rzut, gniazda, sufit, ewakuacja, system przyzywowy i pętla, widoki ścian, rozdzielnica. Wydruk w skali 100 % daje rzuty 1:75.",
         "page": "strona", "cap": "Widok do sali bez sufitu, narysowany z danych.",
     },
 }
@@ -80,7 +80,7 @@ def pretty(limit: str, lang: str) -> str:
 
 def source_text(source: str, lang: str) -> str:
     if lang == "pl":
-        for a, b in (("section", "rozdział"), ("table", "tabela"), ("annex", "załącznik"), ("Act on accessibility 2019", "ustawa o dostępności 2019")):
+        for a, b in (("law", "prawo"), ("standard", "norma"), ("report", "raport"), ("tbc", "sprawdzić"), ("own", "własna"), ("section", "rozdział"), ("table", "tabela"), ("annex", "załącznik"), ("Act on accessibility 2019", "ustawa o dostępności 2019")):
             source = source.replace(a, b)
     return source
 
@@ -100,7 +100,7 @@ def build(path: Path, lang: str) -> Path:
         story += [Image(str(hero), 170 * mm, 170 * mm * 9 / 16), Paragraph(tx["cap"], st["cap"])]
     story += [Paragraph(tx["warn"], st["p"]), Paragraph(tx["h_what"], st["h2"]), *(Paragraph(s.format(**num), st["p"]) for s in tx["what"]), PageBreak(), Paragraph(tx["h_res"], st["h2"])]
     rows = [[Paragraph(c, st["smallb"]) for c in tx["cols"]]]
-    look = [("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#dbeaea")), ("LINEBELOW", (0, 0), (-1, -1), 0.3, colors.HexColor("#c9cdd2")), ("VALIGN", (0, 0), (-1, -1), "MIDDLE"), ("TOPPADDING", (0, 0), (-1, -1), 2), ("BOTTOMPADDING", (0, 0), (-1, -1), 2.5)]
+    look = [("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#dbeaea")), ("LINEBELOW", (0, 0), (-1, -1), 0.3, colors.HexColor("#c9cdd2")), ("VALIGN", (0, 0), (-1, -1), "MIDDLE"), ("TOPPADDING", (0, 0), (-1, -1), 1.6), ("BOTTOMPADDING", (0, 0), (-1, -1), 2)]
     group = None
     good, bad = colors.HexColor("#d9efdc"), colors.HexColor("#f6d5d2")
     for c in checks.CHECKS:
@@ -114,9 +114,9 @@ def build(path: Path, lang: str) -> Path:
         look += [("BACKGROUND", (2, i), (2, i), good if a[c.id]["ok"] else bad), ("BACKGROUND", (3, i), (3, i), good if b[c.id]["ok"] else bad)]
     story += [Table(rows, [68 * mm, 24 * mm, 25 * mm, 25 * mm, 36 * mm], repeatRows=1, style=TableStyle(look)), Spacer(1, 4 * mm), Paragraph(tx["src"], st["cap"]), Paragraph(tx["h_open"], st["h2"])]
     story += [Paragraph(f"{i}. " + s.format(**num), st["p"]) for i, s in enumerate(tx["open"], 1)]
-    story += [Paragraph(tx["h_bom"], st["h2"])]
+    story += [Paragraph(tx["h_sheets"], st["h2"]), Paragraph(tx["sheets"], st["p"]), Paragraph(tx["h_bom"], st["h2"])]
     bom = [[Paragraph(c, st["smallb"]) for c in tx["bom"]]] + [[Paragraph(k, st["small"]), Paragraph(NAMES[k][lang == "pl"], st["small"]), Paragraph(str(v), st["small"])] for k, v in electric.bill_of_materials(dec)]
-    story += [Table(bom, [20 * mm, 90 * mm, 20 * mm], repeatRows=1, hAlign="LEFT", style=TableStyle(look[:5])), Paragraph(tx["h_sheets"], st["h2"]), Paragraph(tx["sheets"], st["p"])]
+    story += [Table(bom, [20 * mm, 90 * mm, 20 * mm], repeatRows=1, hAlign="LEFT", style=TableStyle(look[:5]))]
     path.parent.mkdir(parents=True, exist_ok=True)
 
     def foot(canvas, doc):
