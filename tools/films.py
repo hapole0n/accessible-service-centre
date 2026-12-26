@@ -125,7 +125,7 @@ def tag(im, x, y, text, fill, fg="#ffffff", size=25):
 
 
 def banner():
-    fps, n, june_end = 10, 104, 38
+    fps, n, june_end, room_from = 10, 104, 20, 74
     pw, ph = 2 * 372, 2 * 216
     old, new = Picture(JUNE, pw, ph), Picture(DECEMBER, pw, ph)
     res = [checks.run(old.d), checks.run(new.d)]
@@ -136,6 +136,9 @@ def banner():
     route[0] = [9.0, -0.35]
     length = sum(math.dist(a, b) for a, b in zip(route, route[1:], strict=False))
     paper = (251, 250, 247, 255)
+    room = Image.new("RGBA", (pw, ph), (0, 128, 128, 255))
+    photo = Image.open(ASSETS / "room.jpg").convert("RGB").resize((pw, round(pw * 9 / 16)), Image.LANCZOS)
+    room.paste(photo, (0, (ph - photo.height) // 2))
     frames = []
     for i in range(n):
         s = Ostry(840, 280)
@@ -147,12 +150,9 @@ def banner():
         june = i < june_end
         pic = old if june else new
         if june:
-            im.alpha_composite(wipe(pic.layer("floor", "walls"), ramp(i, 0, 8)))
-            im.alpha_composite(wipe(pic.layer("furniture"), ramp(i, 6, 13)))
-            im.alpha_composite(wipe(pic.layer("exit_signs", "routes"), ramp(i, 11, 17)))
-            for k, (x, y) in enumerate(((2.0, 1.4), (5.5, 1.4), (15.5, 2.0))):
-                if i > 18 + 3 * k:
-                    tag(im, *pic.xy(x, y), "no door", "#c62828")
+            im.alpha_composite(pic.layer("floor", "walls", "furniture", "exit_signs", "routes"))       # complete at once: many places show only the first frame
+            for x, y in ((2.0, 1.4), (5.5, 1.4), (15.5, 2.0)):
+                tag(im, *pic.xy(x, y), "no door", "#c62828" if i % 8 < 5 else "#7d1717", size=21)
             title = "June 2026, as I handed it in"
         else:
             j = i - june_end
@@ -169,25 +169,26 @@ def banner():
                 if u == 1:
                     yaw = math.pi / 2
                 wheelchair(im, pic, x, y, yaw)
-            title = "December 2026, corrected"
+            f = ramp(i, room_from, room_from + 8)
+            if f > 0:
+                im = Image.blend(im, room, f)
+            title = "December 2026, corrected" if f < .5 else "The same room, calculated picture"
         w = s.window(266, 8, 382, 249 - 13, title, "house")
         s.foto(Box(w.x + 1, w.y + 1, pw // 2, ph // 2 - 5), im.convert("RGB").crop((0, 5, pw, ph - 5)))
-        r = s.window(654, 8, 178, 236, "check", "term", status=[f"{passed[0 if june else 1]} of {len(res[0])} passed" if (i > 34 if june else i > june_end + 44) else "running"])
+        r = s.window(654, 8, 178, 236, "check", "term", status=[f"{passed[0 if june else 1]} of {len(res[0])} passed" if (june or i > june_end + 44) else "running"])
         s.sunken(Box(r.x + 1, r.y + 1, r.w - 2, r.h - 2), o.BLACK)
-        k0 = i - 14 if june else i - june_end - 14
+        k0 = i - june_end - 14
         for m, (label, key) in enumerate(show):
             old_ok, new_ok = res[0][key]["ok"], res[1][key]["ok"]
             ok = old_ok if june or m * 3 > k0 else new_ok
-            if june and m * 2 > k0:
-                continue
             s.text(r.x + 8, r.y + 7 + m * 18, "ok" if ok else "no", "term", o.GREEN if ok else (255, 96, 80))
             s.text(r.x + 28, r.y + 7 + m * 18, label, "term", (215, 215, 215))
         s.taskbar([("house", "accessible-service-centre"), ("house", "plan"), ("term", "check")], clock="10.06" if june else "26.12", active=1)
         frames.append(s.gotowa())
     ms = [int(1000 / fps)] * n
-    ms[june_end - 1] = 900
-    ms[-1] = 2600
-    print("banner", zapisz(frames, ASSETS / "banner.webp", ms, quality=80))
+    ms[0] = 1200
+    ms[-1] = 3200
+    print("banner", zapisz(frames, ASSETS / "banner.webp", ms, quality=84, kmin=2, kmax=3))
     return frames, ms
 
 
@@ -320,7 +321,7 @@ def room_film(folder):
         frames.append(s.gotowa())
     ms = [140] * len(frames)
     ms[0], ms[-1] = 900, 2600
-    print("room", zapisz(frames, ASSETS / "room.webp", ms, quality=76))
+    print("room", zapisz(frames, ASSETS / "room.webp", ms, quality=80, kmin=2, kmax=3))
     return frames, ms
 
 
@@ -355,7 +356,7 @@ def sheets():
         w = 1640
         big = [Image.open(convert(files[i], Path(t) / f"{i}.png", w * 2)).convert("RGB") for i in (0, 5)]
         k = 2 * w / 420
-        for im, crop, name, title in ((big[0], (12, 27, 292, 236), "plan.png", "P-00, plan, ways and dimensions, 1:75"), (big[1], (12, 27, 412, 187), "walls.png", "P-05, heights and reach, 1:50")):
+        for im, crop, name, title in ((big[0], (12, 27, 292, 230), "plan.png", "P-00, plan, ways and dimensions, 1:75"), (big[1], (12, 27, 412, 187), "walls.png", "P-05, heights and reach, 1:50")):
             c = im.crop([round(v * k) for v in crop])
             c = c.resize((w, round(c.height * w / c.width)), Image.LANCZOS)
             c = c.crop((0, 0, w, c.height // 2 * 2))

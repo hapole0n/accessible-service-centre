@@ -53,7 +53,7 @@ def font(name: str, size: int | None = None) -> ImageFont.FreeTypeFont:
     file, default = _FILES[name]
     key = (file, size or default)
     if key not in _cache:
-        _cache[key] = ImageFont.truetype(str(FONTS / file), key[1])
+        _cache[key] = ImageFont.truetype(str(FONTS / file), key[1], layout_engine=ImageFont.Layout.BASIC)
     return _cache[key]
 
 

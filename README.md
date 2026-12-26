@@ -2,7 +2,9 @@ English | [Polski](README.pl.md)
 
 # accessible-service-centre
 
-![First the plan of June 2026, three rooms are marked "no door". Then the corrected plan is drawn, a wheelchair goes from the entrance to the desk and the field of the induction loop lights up](docs/assets/banner.webp)
+![First the plan of June 2026, three rooms are marked "no door", 6 of 35 checks passed. Then the corrected plan is drawn, a wheelchair goes from the entrance to the desk, the field of the induction loop lights up and the plan turns into a 3D view](docs/assets/banner.webp)
+
+![A wheelchair comes in through the sliding door, follows the way to desk 1 and stops there, the induction loop in the floor lights up](docs/assets/room.webp)
 
 [![CI](https://github.com/hapole0n/accessible-service-centre/actions/workflows/ci.yml/badge.svg)](https://github.com/hapole0n/accessible-service-centre/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-000080)](LICENSE)
@@ -12,9 +14,7 @@ English | [Polski](README.pl.md)
 
 In June 2026 I designed the electrical installations of a student service centre that everybody can use: in a wheelchair, blind, hard of hearing, short or simply tired. In December I wrote the same room down as data and let a program check it. The design of June passes 6 of 35 checks. The toilet for everybody has no door on any of my eight sheets. The corrected design passes 34, and the one that is left is described below.
 
-![A wheelchair comes in through the sliding door, follows the way to desk 1 and stops there, the induction loop in the floor lights up](docs/assets/room.jpg)
-
-The picture is calculated from the same file as the drawings, with the light of the lamps in the design. There is a capybara in the consultation room. It has an appointment.
+The 3D film is calculated from the same file as the drawings, with the light of the lamps in the design. There is a capybara in the consultation room. It has an appointment.
 
 ## June and December
 

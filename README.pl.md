@@ -2,7 +2,9 @@
 
 # accessible-service-centre
 
-![Najpierw rzut z czerwca 2026, trzy pomieszczenia mają napis "no door", czyli brak drzwi. Potem rysuje się poprawiony rzut, wózek jedzie od wejścia do stanowiska i zapala się pole pętli indukcyjnej](docs/assets/banner.webp)
+![Najpierw rzut z czerwca 2026, trzy pomieszczenia mają napis "no door", czyli brak drzwi. Potem rysuje się poprawiony rzut, wózek jedzie od wejścia do stanowiska, zapala się pole pętli indukcyjnej, a rzut zmienia się w widok 3D](docs/assets/banner.webp)
+
+![Osoba na wózku wjeżdża przez drzwi przesuwne, jedzie do stanowiska 1 i tam się zatrzymuje, w podłodze zapala się pętla indukcyjna](docs/assets/room.webp)
 
 [![CI](https://github.com/hapole0n/accessible-service-centre/actions/workflows/ci.yml/badge.svg)](https://github.com/hapole0n/accessible-service-centre/actions/workflows/ci.yml)
 [![Licencja: MIT](https://img.shields.io/badge/licencja-MIT-000080)](LICENSE)
@@ -12,9 +14,7 @@
 
 W czerwcu 2026 zaprojektowałem instalacje elektryczne centrum obsługi studenta, z którego może korzystać każdy: osoba na wózku, niewidoma, słabosłysząca, niska albo po prostu zmęczona. W grudniu zapisałem tę samą salę jako dane i sprawdziłem ją programem. Projekt z czerwca spełnia 6 z 35 wymagań. WC dostępne nie ma drzwi na żadnym z moich ośmiu arkuszy. Poprawiony projekt spełnia 34, a to jedno, którego nie spełnia, opisuję niżej.
 
-![Osoba na wózku wjeżdża przez drzwi przesuwne, jedzie do stanowiska 1 i tam się zatrzymuje, w podłodze zapala się pętla indukcyjna](docs/assets/room.jpg)
-
-Obraz jest policzony z tego samego pliku co rysunki, ze światłem opraw z projektu. W pokoju konsultacji siedzi kapibara. Ma umówioną wizytę.
+Film 3D jest policzony z tego samego pliku co rysunki, ze światłem opraw z projektu. W pokoju konsultacji siedzi kapibara. Ma umówioną wizytę.
 
 ## Czerwiec i grudzień
 
