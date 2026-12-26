@@ -54,3 +54,17 @@ def test_walls_have_gaps_exactly_at_the_doors():
             at = q["at"] - (0.1 if q["room"] == "hall" else 0)
             x, y = (along, at) if q["wall"] == "h" else (at, along)
             assert any(r.contains(x, y) for r in pieces) is not open_, (q["id"], along)
+
+
+def test_wall_view_shows_only_its_own_side():
+    """The switch of the consultation room hangs inside, view E is drawn from the entrance."""
+    from centre.svg import Svg
+    from centre.views import Wall
+
+    d = load(DECEMBER)
+    seen = {}
+    for look in ("right", "left"):
+        s = Svg(200, 100)
+        Wall(s, d, 10, 10, "v", 13.0, 0.0, 4.0, look, "en").draw("E")
+        seen[look] = ">S<" in s.source()
+    assert seen == {"right": False, "left": True}

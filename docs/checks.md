@@ -31,7 +31,7 @@ Written by `centre results`. June passes 6 of 35, December 34 of 35.
 |---|---|---|---|---|---|
 | Accessible desk, height of the top | ≤ 0.80 m | not in the design, **not passed** | 0.76 m, passed | 0.76 m | tbc |
 | Accessible desk, free height for the knees | ≥ 0.70 m | not in the design, **not passed** | 0.7 m, passed | 0.70 m high, 0.60 m deep, 1.40 m wide | tbc |
-| Heights of everything that is pressed | 0.80 - 1.10 m | 0.90 - 1.20 m, **not passed** | 0.95 - 1.10 m, passed | The upper end came down from 1.20 to 1.10 m | tbc |
+| Heights of everything that is pressed | 0.80 - 1.10 m | 0.90 - 1.20 m, **not passed** | 0.80 - 1.10 m, passed | The upper end came down from 1.20 to 1.10 m, the screen of the ticket machine is counted | tbc |
 
 ## Power
 
@@ -39,7 +39,7 @@ Written by `centre results`. June passes 6 of 35, December 34 of 35.
 |---|---|---|---|---|---|
 | Wall socket farthest from a wall | ≤ 0.75 m | 3 m, **not passed** | 0 m, passed | Every wall socket has a wall | own |
 | Ordinary sockets in the toilet | 0  | 2, **not passed** | 0, passed | One socket IP44 beside the basin | report: section 6.1 |
-| Largest voltage drop | ≤ 3 / 5 % | not in the design, **not passed** | 0.94 %, passed | Calculated for nine circuits | standard: PN-HD 60364-5-52, annex G |
+| Largest voltage drop | ≤ 3 / 5 % | not in the design, **not passed** | 3.08 %, passed | Calculated for nine circuits, the largest is in the 24 V circuit of the call system | standard: PN-HD 60364-5-52, annex G |
 
 ## Call for help
 
@@ -89,4 +89,4 @@ Written by `centre results`. June passes 6 of 35, December 34 of 35.
 |---|---|---|---|---|---|
 | Scale of the sheets, written 1:75 | 1:75  | 1:59, **not passed** | 1:75, passed | Measured by a test | report: section 9 |
 
-`law`: Polish regulation, `standard`: European standard, `report`: promise of my report of June, `tbc`: usual value, to be checked in the standard, `own`: my own limit. WT is the regulation on the technical conditions for buildings of 2002. I quote the numbers from the text I know: compare them with the version in force before you use them. June gave no luminous flux and no current of the loop. Its light is calculated with the lamps of December, its loop with the current that gives 0.4 A/m at the accessible desk.
+`law`: Polish regulation, `standard`: European standard, `report`: promise of my report of June, `tbc`: usual value, to be checked in the standard, `own`: my own limit. WT is the regulation on the technical conditions for buildings of 2002. I quote the numbers from the text I know: compare them with the version in force before you use them. June gave no luminous flux and no current of the loop. Its light is calculated with the lamps of December, its loop with the current that gives 0.4 A/m at the accessible desk. June gave no size of the two wheelchair places either: the overlap is calculated with 0.90 x 1.40 m.

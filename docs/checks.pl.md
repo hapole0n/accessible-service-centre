@@ -31,7 +31,7 @@ Plik pisze `centre results`. Czerwiec spełnia 6 z 35, grudzień 34 z 35.
 |---|---|---|---|---|---|
 | Stanowisko dostępne, wysokość blatu | ≤ 0,80 m | brak w projekcie, **nie** | 0,76 m, tak | 0,76 m | sprawdzić |
 | Stanowisko dostępne, wolna wysokość na kolana | ≥ 0,70 m | brak w projekcie, **nie** | 0,7 m, tak | 0,70 m wysokości, 0,60 m głębokości, 1,40 m szerokości | sprawdzić |
-| Wysokości wszystkiego, co się naciska | 0,80 - 1,10 m | 0,90 - 1,20 m, **nie** | 0,95 - 1,10 m, tak | Górna granica obniżona z 1,20 do 1,10 m | sprawdzić |
+| Wysokości wszystkiego, co się naciska | 0,80 - 1,10 m | 0,90 - 1,20 m, **nie** | 0,80 - 1,10 m, tak | Górna granica obniżona z 1,20 do 1,10 m, ekran biletomatu jest wliczony | sprawdzić |
 
 ## Zasilanie
 
@@ -39,7 +39,7 @@ Plik pisze `centre results`. Czerwiec spełnia 6 z 35, grudzień 34 z 35.
 |---|---|---|---|---|---|
 | Gniazdo ścienne najdalej od ściany | ≤ 0,75 m | 3 m, **nie** | 0 m, tak | Każde gniazdo ścienne ma swoją ścianę | własna |
 | Zwykłe gniazda w WC | 0  | 2, **nie** | 0, tak | Jedno gniazdo IP44 obok umywalki | raport: rozdział 6.1 |
-| Największy spadek napięcia | ≤ 3 / 5 % | brak w projekcie, **nie** | 0,94 %, tak | Policzony dla dziewięciu obwodów | norma: PN-HD 60364-5-52, załącznik G |
+| Największy spadek napięcia | ≤ 3 / 5 % | brak w projekcie, **nie** | 3,08 %, tak | Policzony dla dziewięciu obwodów, największy jest w obwodzie 24 V systemu przyzywowego | norma: PN-HD 60364-5-52, załącznik G |
 
 ## Wezwanie pomocy
 
@@ -89,4 +89,4 @@ Plik pisze `centre results`. Czerwiec spełnia 6 z 35, grudzień 34 z 35.
 |---|---|---|---|---|---|
 | Skala arkuszy, napisane 1:75 | 1:75  | 1:59, **nie** | 1:75, tak | Mierzona testem | raport: rozdział 9 |
 
-`prawo`: polski przepis, `norma`: norma europejska, `raport`: obietnica mojego sprawozdania z czerwca, `sprawdzić`: wartość zwyczajowa, do sprawdzenia w normie, `własna`: moja własna granica. WT to rozporządzenie o warunkach technicznych budynków z 2002 r. Podaję liczby z tekstu, który znam: przed użyciem trzeba je porównać z obowiązującą wersją. W czerwcu nie podałem strumienia opraw ani prądu pętli. Światło z czerwca jest policzone z oprawami z grudnia, a pętla z prądem, który daje 0,4 A/m przy stanowisku dostępnym.
+`prawo`: polski przepis, `norma`: norma europejska, `raport`: obietnica mojego sprawozdania z czerwca, `sprawdzić`: wartość zwyczajowa, do sprawdzenia w normie, `własna`: moja własna granica. WT to rozporządzenie o warunkach technicznych budynków z 2002 r. Podaję liczby z tekstu, który znam: przed użyciem trzeba je porównać z obowiązującą wersją. W czerwcu nie podałem strumienia opraw ani prądu pętli. Światło z czerwca jest policzone z oprawami z grudnia, a pętla z prądem, który daje 0,4 A/m przy stanowisku dostępnym. Nie podałem też wymiarów dwóch miejsc dla wózków: zachodzenie na siebie jest policzone dla 0,90 x 1,40 m.

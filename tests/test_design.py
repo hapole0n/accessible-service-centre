@@ -54,6 +54,14 @@ def test_voltage_drop_by_hand():
     assert r["drop_percent"] == pytest.approx(100 * 2 * r["power_w"] * r["length_m"] / (56 * 2.5 * 230**2), abs=0.01)
 
 
+def test_call_system_is_calculated_with_24_volt():
+    """40 W at 24 V over 18.7 m of 1.5 mm2: 1.67 A and 3.09 %."""
+    r = next(r for r in electric.circuit_table(load(DECEMBER)) if r["id"] == "F7")
+    assert (r["volt"], r["power_w"], r["length_m"]) == (24, 40, 18.7)
+    assert r["current_a"] == pytest.approx(40 / 24, abs=0.005)
+    assert r["drop_percent"] == pytest.approx(100 * 2 * 40 * 18.7 / (56 * 1.5 * 24**2), abs=0.02)
+
+
 def test_no_private_number_in_the_repository():
     import re
 

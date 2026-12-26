@@ -10,7 +10,7 @@ from .model import WALL, Design, Rect
 
 LAYERS = {"A-WALL": 7, "A-DOOR": 8, "A-FURN": 9, "A-SANI": 9, "A-WAY": 4, "A-TACTILE": 2, "A-SIGN": 5, "A-TEXT": 7, "A-DIM": 8, "E-LIGHT": 30, "E-EMERGENCY": 3, "E-EXIT": 3, "E-SOCKET": 5, "E-CONTROL": 30, "E-BOARD": 7,
           "T-CALL": 1, "T-DOOR": 6, "T-LOOP": 4}
-LAYER_OF = {"S": "E-CONTROL", "C": "E-CONTROL", "RG": "E-BOARD", "PR": "T-CALL", "LC": "T-CALL", "RS": "T-CALL", "LA": "T-CALL", "CP": "T-CALL", "VD": "T-DOOR", "OD": "T-DOOR", "EZ": "T-DOOR", "M": "T-DOOR", "ZS": "T-DOOR", "LP": "T-LOOP"}
+LAYER_OF = {"S": "E-CONTROL", "C": "E-CONTROL", "RG": "E-BOARD", "PR": "T-CALL", "LC": "T-CALL", "RS": "T-CALL", "LA": "T-CALL", "CP": "T-CALL", "VD": "T-DOOR", "OD": "T-DOOR", "EZ": "T-DOOR", "M": "T-DOOR", "ZS": "T-DOOR", "LP": "T-LOOP", "BT": "E-CONTROL"}
 
 
 def _rect(msp, r: Rect, layer: str):
@@ -83,8 +83,9 @@ def write(design: Design, path: Path, lang: str = "en") -> Path:
         layer = LAYER_OF.get(v.type, "E-SOCKET")
         msp.add_circle((v.x, v.y), 0.12, dxfattribs={"layer": layer})
         label(v.type, v.x, v.y, layer, 0.09)
-        if isinstance(v.h, float):
-            label(f"h={v.h:.2f}", v.x, v.y - 0.2, layer, 0.07)
+        if v.h is not None:
+            hs = v.h if isinstance(v.h, tuple) else (v.h,)
+            label("h=" + "-".join(f"{h:.2f}" for h in hs), v.x, v.y - 0.2, layer, 0.07)
     for s in design.raw["exit_signs"]:
         _rect(msp, Rect(s["x"] - 0.2, s["y"] - 0.1, s["x"] + 0.2, s["y"] + 0.1), "E-EXIT")
         label(s["id"], s["x"], s["y"], "E-EXIT", 0.1)

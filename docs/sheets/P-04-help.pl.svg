@@ -275,6 +275,7 @@
 <path d="M254.67 60 L254.67 53.33" fill="none" stroke="#9aa0a7" stroke-width="0.1"/>
 <rect x="171.33" y="181.33" width="9.33" height="5.33" fill="#ffffff" stroke="#9aa0a7" stroke-width="0.16"/>
 <rect x="172.67" y="166.67" width="6.67" height="5.33" fill="#ffffff" stroke="#9aa0a7" stroke-width="0.16"/>
+<path d="M172.67 167.33 L172.67 171.33" fill="none" stroke="#1450b4" stroke-width="0.9"/>
 <rect x="234" y="177.33" width="21.33" height="12" fill="#ffffff" stroke="#9aa0a7" stroke-width="0.16"/>
 <circle cx="239.33" cy="172.67" r="3.07" fill="#ffffff" stroke="#9aa0a7" stroke-width="0.16"/>
 <circle cx="250" cy="172.67" r="3.07" fill="#ffffff" stroke="#9aa0a7" stroke-width="0.16"/>
@@ -298,6 +299,9 @@
 <text x="87.33" y="67.33" font-size="2.9" fill="#1f2328" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="0.81" stroke-linejoin="round" paint-order="stroke">Poczekalnia</text>
 <text x="215.33" y="91.33" font-size="2.9" fill="#1f2328" font-weight="bold" text-anchor="middle" stroke="#ffffff" stroke-width="0.81" stroke-linejoin="round" paint-order="stroke">Stanowiska obsługi</text>
 <text x="154" y="220.27" font-size="2.9" fill="#1f2328" font-weight="bold" text-anchor="middle">Wejście</text>
+<rect x="170.67" y="167.33" width="4" height="4" fill="#ffffff" stroke="#1450b4" stroke-width="0.35"/>
+<text x="172.67" y="170.04" font-size="1.95" fill="#1450b4" font-weight="bold" text-anchor="middle">BT</text>
+<text x="172.67" y="166.63" font-size="1.9" fill="#1450b4" text-anchor="middle" stroke="#ffffff" stroke-width="0.53" stroke-linejoin="round" paint-order="stroke">0,80 - 1,10</text>
 <circle cx="206.67" cy="118.67" r="2" fill="#ffffff" stroke="#c62828" stroke-width="0.35"/>
 <text x="206.67" y="119.37" font-size="1.95" fill="#c62828" font-weight="bold" text-anchor="middle">PR</text>
 <text x="206.67" y="115.97" font-size="1.9" fill="#c62828" text-anchor="middle" stroke="#ffffff" stroke-width="0.53" stroke-linejoin="round" paint-order="stroke">0,95</text>
@@ -383,21 +387,27 @@
 <rect x="323.8" y="110.9" width="4.4" height="4.2" fill="#ffffff" stroke="#007a7a" stroke-width="0.35"/>
 <text x="326" y="113.75" font-size="2" fill="#007a7a" font-weight="bold" text-anchor="middle">LP</text>
 <text x="333" y="113.9" font-size="2.7" fill="#1f2328">wzmacniacz pętli</text>
-<path d="M322 120 L330 120" fill="none" stroke="#007a7a" stroke-width="0.6" stroke-dasharray="2.2 1.1"/>
-<text x="333" y="120.9" font-size="2.7" fill="#1f2328">przewód pętli, w podłodze</text>
-<text x="322" y="135" font-size="3.4" fill="#1f2328" font-weight="bold">Uwagi</text>
-<rect x="322" y="139.4" width="1.1" height="1.1" fill="#007a7a"/>
-<text x="325" y="141" font-size="2.7" fill="#1f2328">Linka w WC kończy się 0,10 m nad podłogą:</text>
-<text x="325" y="145.1" font-size="2.7" fill="#1f2328">sięgnie do niej osoba, która upadła.</text>
-<rect x="322" y="149" width="1.1" height="1.1" fill="#007a7a"/>
-<text x="325" y="150.6" font-size="2.7" fill="#1f2328">Wezwanie widać nad drzwiami WC i na ścianie obok</text>
-<text x="325" y="154.7" font-size="2.7" fill="#1f2328">stanowisk, światło i dźwięk.</text>
-<rect x="322" y="158.6" width="1.1" height="1.1" fill="#007a7a"/>
-<text x="325" y="160.2" font-size="2.7" fill="#1f2328">Pętla: 2 zwoje, 1,5 A daje 0,4 A/m przy głowie</text>
-<text x="325" y="164.3" font-size="2.7" fill="#1f2328">1,20 m nad podłogą.</text>
-<rect x="322" y="168.2" width="1.1" height="1.1" fill="#007a7a"/>
-<text x="325" y="169.8" font-size="2.7" fill="#1f2328">System przyzywowy i drzwi mają zasilanie</text>
-<text x="325" y="173.9" font-size="2.7" fill="#1f2328">buforowe.</text>
+<rect x="323.8" y="117.9" width="4.4" height="4.2" fill="#ffffff" stroke="#1450b4" stroke-width="0.35"/>
+<text x="326" y="120.75" font-size="2" fill="#1450b4" font-weight="bold" text-anchor="middle">BT</text>
+<text x="333" y="120.9" font-size="2.7" fill="#1f2328">biletomat, ekran dotykowy</text>
+<path d="M322 127 L330 127" fill="none" stroke="#007a7a" stroke-width="0.6" stroke-dasharray="2.2 1.1"/>
+<text x="333" y="127.9" font-size="2.7" fill="#1f2328">przewód pętli, w podłodze</text>
+<text x="322" y="142" font-size="3.4" fill="#1f2328" font-weight="bold">Uwagi</text>
+<rect x="322" y="146.4" width="1.1" height="1.1" fill="#007a7a"/>
+<text x="325" y="148" font-size="2.7" fill="#1f2328">Linka w WC kończy się 0,10 m nad podłogą:</text>
+<text x="325" y="152.1" font-size="2.7" fill="#1f2328">sięgnie do niej osoba, która upadła.</text>
+<rect x="322" y="156" width="1.1" height="1.1" fill="#007a7a"/>
+<text x="325" y="157.6" font-size="2.7" fill="#1f2328">Wezwanie widać nad drzwiami WC i na ścianie obok</text>
+<text x="325" y="161.7" font-size="2.7" fill="#1f2328">stanowisk, światło i dźwięk.</text>
+<rect x="322" y="165.6" width="1.1" height="1.1" fill="#007a7a"/>
+<text x="325" y="167.2" font-size="2.7" fill="#1f2328">Pętla: 2 zwoje, 1,5 A daje 0,4 A/m przy głowie</text>
+<text x="325" y="171.3" font-size="2.7" fill="#1f2328">1,20 m nad podłogą.</text>
+<rect x="322" y="175.2" width="1.1" height="1.1" fill="#007a7a"/>
+<text x="325" y="176.8" font-size="2.7" fill="#1f2328">System przyzywowy ma zasilacz buforowy ZS 24 V,</text>
+<text x="325" y="180.9" font-size="2.7" fill="#1f2328">napęd drzwi ma własny akumulator.</text>
+<rect x="322" y="184.8" width="1.1" height="1.1" fill="#007a7a"/>
+<text x="325" y="186.4" font-size="2.7" fill="#1f2328">Ekran biletomatu patrzy na drogę, przed nim jest</text>
+<text x="325" y="190.5" font-size="2.7" fill="#1f2328">wolne pole 1,50 m.</text>
 <rect x="34" y="234.7" width="186" height="4.6" fill="#e7efef"/>
 <text x="35" y="238" font-size="2.5" fill="#1f2328" font-weight="bold">Tablica</text>
 <text x="105" y="238" font-size="2.5" fill="#1f2328" font-weight="bold">Litera mm</text>

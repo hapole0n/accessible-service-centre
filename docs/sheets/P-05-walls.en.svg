@@ -187,9 +187,6 @@
 <rect x="192.5" y="167.5" width="3" height="3" rx="0.3" fill="#ffffff" stroke="#1450b4" stroke-width="0.35"/>
 <text x="194" y="169.7" font-size="1.9" fill="#1450b4" font-weight="bold" text-anchor="middle">G</text>
 <text x="194" y="172.9" font-size="2" fill="#1450b4" text-anchor="middle" stroke="#faf8f3" stroke-width="0.56" stroke-linejoin="round" paint-order="stroke">0.45</text>
-<rect x="238.5" y="155.5" width="3" height="3" rx="0.3" fill="#ffffff" stroke="#b56a00" stroke-width="0.35"/>
-<text x="240" y="157.7" font-size="1.9" fill="#b56a00" font-weight="bold" text-anchor="middle">S</text>
-<text x="240" y="160.9" font-size="2" fill="#b56a00" text-anchor="middle" stroke="#faf8f3" stroke-width="0.56" stroke-linejoin="round" paint-order="stroke">1.05</text>
 <rect x="182" y="130" width="8" height="4" fill="#1b7f3b"/>
 <g transform="translate(186 132) rotate(0) scale(1)">
 <path d="M-1.5 0 L1.4 0" fill="none" stroke="#ffffff" stroke-width="0.5"/>
@@ -239,76 +236,81 @@
 <text x="115" y="214" font-size="2.5" fill="#1f2328" font-weight="bold">Height m</text>
 <text x="145" y="214" font-size="2.5" fill="#1f2328" font-weight="bold">Pressed by hand</text>
 <path d="M18 215.3 L180 215.3" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
-<text x="19" y="218.6" font-size="2.5" fill="#1f2328">M</text>
-<text x="37" y="218.6" font-size="2.5" fill="#1f2328">monitor of the video panel</text>
-<text x="115" y="218.6" font-size="2.5" fill="#1f2328">1.05</text>
+<text x="19" y="218.6" font-size="2.5" fill="#1f2328">BT</text>
+<text x="37" y="218.6" font-size="2.5" fill="#1f2328">ticket machine, touch screen</text>
+<text x="115" y="218.6" font-size="2.5" fill="#1f2328">0.80 - 1.10</text>
 <text x="145" y="218.6" font-size="2.5" fill="#1f2328">yes</text>
 <path d="M18 219.9 L180 219.9" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
-<text x="19" y="223.2" font-size="2.5" fill="#1f2328">OD</text>
-<text x="37" y="223.2" font-size="2.5" fill="#1f2328">button that opens the door</text>
+<text x="19" y="223.2" font-size="2.5" fill="#1f2328">M</text>
+<text x="37" y="223.2" font-size="2.5" fill="#1f2328">monitor of the video panel</text>
 <text x="115" y="223.2" font-size="2.5" fill="#1f2328">1.05</text>
 <text x="145" y="223.2" font-size="2.5" fill="#1f2328">yes</text>
 <path d="M18 224.5 L180 224.5" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
-<text x="19" y="227.8" font-size="2.5" fill="#1f2328">PR</text>
-<text x="37" y="227.8" font-size="2.5" fill="#1f2328">call for help, button</text>
-<text x="115" y="227.8" font-size="2.5" fill="#1f2328">0.95</text>
+<text x="19" y="227.8" font-size="2.5" fill="#1f2328">OD</text>
+<text x="37" y="227.8" font-size="2.5" fill="#1f2328">button that opens the door</text>
+<text x="115" y="227.8" font-size="2.5" fill="#1f2328">1.05</text>
 <text x="145" y="227.8" font-size="2.5" fill="#1f2328">yes</text>
 <path d="M18 229.1 L180 229.1" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
-<text x="19" y="232.4" font-size="2.5" fill="#1f2328">RS</text>
-<text x="37" y="232.4" font-size="2.5" fill="#1f2328">reset of the call</text>
-<text x="115" y="232.4" font-size="2.5" fill="#1f2328">1.05</text>
+<text x="19" y="232.4" font-size="2.5" fill="#1f2328">PR</text>
+<text x="37" y="232.4" font-size="2.5" fill="#1f2328">call for help, button</text>
+<text x="115" y="232.4" font-size="2.5" fill="#1f2328">0.95</text>
 <text x="145" y="232.4" font-size="2.5" fill="#1f2328">yes</text>
 <path d="M18 233.7 L180 233.7" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
-<text x="19" y="237" font-size="2.5" fill="#1f2328">S</text>
-<text x="37" y="237" font-size="2.5" fill="#1f2328">light scenes, buttons</text>
+<text x="19" y="237" font-size="2.5" fill="#1f2328">RS</text>
+<text x="37" y="237" font-size="2.5" fill="#1f2328">reset of the call</text>
 <text x="115" y="237" font-size="2.5" fill="#1f2328">1.05</text>
 <text x="145" y="237" font-size="2.5" fill="#1f2328">yes</text>
 <path d="M18 238.3 L180 238.3" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
-<text x="19" y="241.6" font-size="2.5" fill="#1f2328">VD</text>
-<text x="37" y="241.6" font-size="2.5" fill="#1f2328">video panel outside</text>
-<text x="115" y="241.6" font-size="2.5" fill="#1f2328">1.10</text>
+<text x="19" y="241.6" font-size="2.5" fill="#1f2328">S</text>
+<text x="37" y="241.6" font-size="2.5" fill="#1f2328">light scenes, buttons</text>
+<text x="115" y="241.6" font-size="2.5" fill="#1f2328">1.05</text>
 <text x="145" y="241.6" font-size="2.5" fill="#1f2328">yes</text>
 <path d="M18 242.9 L180 242.9" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
-<text x="19" y="246.2" font-size="2.5" fill="#1f2328">C</text>
-<text x="37" y="246.2" font-size="2.5" fill="#1f2328">presence and light sensor</text>
-<text x="115" y="246.2" font-size="2.5" fill="#1f2328">3.00</text>
-<text x="145" y="246.2" font-size="2.5" fill="#1f2328">no</text>
+<text x="19" y="246.2" font-size="2.5" fill="#1f2328">VD</text>
+<text x="37" y="246.2" font-size="2.5" fill="#1f2328">video panel outside</text>
+<text x="115" y="246.2" font-size="2.5" fill="#1f2328">1.10</text>
+<text x="145" y="246.2" font-size="2.5" fill="#1f2328">yes</text>
 <path d="M18 247.5 L180 247.5" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
-<text x="19" y="250.8" font-size="2.5" fill="#1f2328">CP</text>
-<text x="37" y="250.8" font-size="2.5" fill="#1f2328">central unit of the call system</text>
-<text x="115" y="250.8" font-size="2.5" fill="#1f2328">1.40</text>
+<text x="19" y="250.8" font-size="2.5" fill="#1f2328">C</text>
+<text x="37" y="250.8" font-size="2.5" fill="#1f2328">presence and light sensor</text>
+<text x="115" y="250.8" font-size="2.5" fill="#1f2328">3.00</text>
 <text x="145" y="250.8" font-size="2.5" fill="#1f2328">no</text>
 <path d="M18 252.1 L180 252.1" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
-<text x="19" y="255.4" font-size="2.5" fill="#1f2328">EZ</text>
-<text x="37" y="255.4" font-size="2.5" fill="#1f2328">drive of the sliding door</text>
-<text x="115" y="255.4" font-size="2.5" fill="#1f2328">2.35</text>
+<text x="19" y="255.4" font-size="2.5" fill="#1f2328">CP</text>
+<text x="37" y="255.4" font-size="2.5" fill="#1f2328">central unit of the call system</text>
+<text x="115" y="255.4" font-size="2.5" fill="#1f2328">1.40</text>
 <text x="145" y="255.4" font-size="2.5" fill="#1f2328">no</text>
 <path d="M18 256.7 L180 256.7" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
-<text x="19" y="260" font-size="2.5" fill="#1f2328">G</text>
-<text x="37" y="260" font-size="2.5" fill="#1f2328">double socket 230 V</text>
-<text x="115" y="260" font-size="2.5" fill="#1f2328">0.45</text>
+<text x="19" y="260" font-size="2.5" fill="#1f2328">EZ</text>
+<text x="37" y="260" font-size="2.5" fill="#1f2328">drive of the sliding door</text>
+<text x="115" y="260" font-size="2.5" fill="#1f2328">2.35</text>
 <text x="145" y="260" font-size="2.5" fill="#1f2328">no</text>
 <path d="M18 261.3 L180 261.3" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
-<text x="19" y="264.6" font-size="2.5" fill="#1f2328">GD</text>
-<text x="37" y="264.6" font-size="2.5" fill="#1f2328">display with the numbers</text>
-<text x="115" y="264.6" font-size="2.5" fill="#1f2328">2.30</text>
+<text x="19" y="264.6" font-size="2.5" fill="#1f2328">G</text>
+<text x="37" y="264.6" font-size="2.5" fill="#1f2328">double socket 230 V</text>
+<text x="115" y="264.6" font-size="2.5" fill="#1f2328">0.45</text>
 <text x="145" y="264.6" font-size="2.5" fill="#1f2328">no</text>
 <path d="M18 265.9 L180 265.9" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
-<text x="19" y="269.2" font-size="2.5" fill="#1f2328">GF</text>
-<text x="37" y="269.2" font-size="2.5" fill="#1f2328">socket block in the furniture, 230 V and RJ45</text>
-<text x="115" y="269.2" font-size="2.5" fill="#1f2328">0.60</text>
+<text x="19" y="269.2" font-size="2.5" fill="#1f2328">GD</text>
+<text x="37" y="269.2" font-size="2.5" fill="#1f2328">display with the numbers</text>
+<text x="115" y="269.2" font-size="2.5" fill="#1f2328">2.30</text>
 <text x="145" y="269.2" font-size="2.5" fill="#1f2328">no</text>
 <path d="M18 270.5 L180 270.5" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
-<text x="19" y="273.8" font-size="2.5" fill="#1f2328">GK</text>
-<text x="37" y="273.8" font-size="2.5" fill="#1f2328">ticket machine</text>
-<text x="115" y="273.8" font-size="2.5" fill="#1f2328">0.30</text>
+<text x="19" y="273.8" font-size="2.5" fill="#1f2328">GF</text>
+<text x="37" y="273.8" font-size="2.5" fill="#1f2328">socket block in the furniture, 230 V and RJ45</text>
+<text x="115" y="273.8" font-size="2.5" fill="#1f2328">0.60</text>
 <text x="145" y="273.8" font-size="2.5" fill="#1f2328">no</text>
 <path d="M18 275.1 L180 275.1" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
-<text x="19" y="278.4" font-size="2.5" fill="#1f2328">GW</text>
-<text x="37" y="278.4" font-size="2.5" fill="#1f2328">socket for charging a wheelchair</text>
-<text x="115" y="278.4" font-size="2.5" fill="#1f2328">0.50</text>
+<text x="19" y="278.4" font-size="2.5" fill="#1f2328">GK</text>
+<text x="37" y="278.4" font-size="2.5" fill="#1f2328">socket of the ticket machine</text>
+<text x="115" y="278.4" font-size="2.5" fill="#1f2328">0.30</text>
 <text x="145" y="278.4" font-size="2.5" fill="#1f2328">no</text>
 <path d="M18 279.7 L180 279.7" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
+<text x="19" y="283" font-size="2.5" fill="#1f2328">GW</text>
+<text x="37" y="283" font-size="2.5" fill="#1f2328">socket for charging a wheelchair</text>
+<text x="115" y="283" font-size="2.5" fill="#1f2328">0.50</text>
+<text x="145" y="283" font-size="2.5" fill="#1f2328">no</text>
+<path d="M18 284.3 L180 284.3" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
 <rect x="184" y="210.7" width="126.1" height="4.6" fill="#e7efef"/>
 <text x="185" y="214" font-size="2.5" fill="#1f2328" font-weight="bold">Code</text>
 <text x="203" y="214" font-size="2.5" fill="#1f2328" font-weight="bold">Device</text>

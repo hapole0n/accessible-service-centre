@@ -12,7 +12,7 @@
 
 **To jest projekt studencki. Nie został zbudowany i nie jest projektem budowlanym.**
 
-W czerwcu 2026 zaprojektowałem instalacje elektryczne centrum obsługi studenta, z którego może korzystać każdy: osoba na wózku, niewidoma, słabosłysząca, niska albo po prostu zmęczona. W grudniu zapisałem tę samą salę jako dane i sprawdziłem ją programem. Projekt z czerwca spełnia 6 z 35 wymagań. WC dostępne nie ma drzwi na żadnym z moich ośmiu arkuszy. Poprawiony projekt spełnia 34, a to jedno, którego nie spełnia, opisuję niżej.
+W czerwcu 2026 zaprojektowałem instalacje elektryczne centrum obsługi studenta, z którego może korzystać każdy: osoba na wózku, niewidoma, słabosłysząca, niska albo po prostu zmęczona. W grudniu ta sama sala została zapisana jako dane i sprawdzona programem. Projekt z czerwca spełnia 6 z 35 wymagań. WC dostępne nie ma drzwi na żadnym z moich ośmiu arkuszy. Poprawiony projekt spełnia 34, a to jedno, którego nie spełnia, opisuję niżej.
 
 Film 3D jest policzony z tego samego pliku co rysunki, ze światłem opraw z projektu. W pokoju konsultacji siedzi kapibara. Ma umówioną wizytę.
 
@@ -54,7 +54,7 @@ W [wydaniu](https://github.com/hapole0n/accessible-service-centre/releases/lates
 
 ![Oprawy obu projektów zapalają się po kolei, liczby w luksach przy stanowiskach, wejściu i w WC](docs/assets/light.webp)
 
-W czerwcu podałem położenie opraw, ale nie ich strumień świetlny. Dlatego oba projekty liczę z tymi samymi oprawami i różni je tylko położenie. W czerwcu między wejściem a salą nie było żadnej oprawy: wychodzi 97 lx, a moja własna tabela obiecywała 200. Teraz jest tam 277 lx, a najciemniejsze stanowisko ma 542 lx zamiast 410.
+W czerwcu podałem położenie opraw, ale nie ich strumień świetlny. Dlatego oba projekty są policzone z tymi samymi oprawami i różnią się tylko ich położeniem. W czerwcu między wejściem a salą nie było żadnej oprawy: wychodzi 97 lx, a moja własna tabela obiecywała 200. Teraz jest tam 277 lx, a najciemniejsze stanowisko ma 542 lx zamiast 410.
 
 Ceną jest większa moc. Oprawy z grudnia biorą razem 738 W, te z czerwca brałyby 498 W.
 
@@ -68,7 +68,7 @@ W czerwcu narysowałem pętlę jako ramkę wokół dwóch stanowisk. Jej krawęd
 
 Teraz przewód leży wokół miejsca tej osoby, ma 1,80 x 1,90 m i dwa zwoje. Program sumuje pole czterech boków z prawa Biota i Savarta. Prąd 1,5 A daje 0,4 A/m przy głowie osoby siedzącej. W promieniu 0,3 m wokół głowy poziom zmienia się najwyżej o 1,1 dB, a przy sąsiednim stanowisku jest niższy o 31 dB. Testy porównują wzór z gotowym rozwiązaniem dla osi prostokąta, z sumą 4000 krótkich odcinków przewodu na każdy bok i z polem dipola w dużej odległości.
 
-**Nierozwiązane:** osoba stojąca słyszy pętlę o 5,9 dB słabiej, a EN 60118-4 dopuszcza 3 dB. Większa pętla byłaby równiejsza, ale sąsiad słyszałby więcej. To stanowisko jest do siedzenia, więc zostawiłem pętlę i czerwony wynik w tabeli.
+**Nierozwiązane:** osoba stojąca słyszy pętlę o 5,9 dB słabiej, a EN 60118-4 dopuszcza 3 dB. Większa pętla byłaby równiejsza, ale sąsiad słyszałby więcej. To stanowisko jest do siedzenia, więc pętla zostaje bez zmian, a wynik w tabeli jest czerwony.
 
 ## Jak to działa
 
@@ -84,12 +84,12 @@ flowchart LR
     C --> P
 ```
 
-Sala jest plikiem tekstowym: ściany, drzwi, stanowiska oraz każde gniazdo, oprawa, przycisk i znak z położeniem i wysokością. Gdy przesunę w pliku krzesło, zmienią się rysunki, zestawienie materiałów i wyniki sprawdzeń.
+Sala jest plikiem tekstowym: ściany, drzwi, stanowiska oraz każde gniazdo, oprawa, przycisk i znak z położeniem i wysokością. Po przesunięciu krzesła w pliku zmieniają się rysunki, zestawienie materiałów i wyniki sprawdzeń.
 
 - **Drogi:** podłoga to siatka co 2 cm. Program szuka największego koła, które przejedzie od wejścia do danego miejsca i niczego nie dotknie.
 - **Znaki ewakuacyjne:** test staje przed każdym znakiem, idzie za strzałką i musi zbliżyć się do drzwi.
 - **Oznaczenia:** litera jest dość duża, jeśli z jej odległości przeczyta ją osoba o ostrości wzroku 0,1.
-- **Obwody:** długość, prąd i spadek napięcia dziewięciu obwodów, najwyżej 0,94 %.
+- **Obwody:** długość, prąd i spadek napięcia dziewięciu obwodów, najwyżej 3,1 %, w obwodzie 24 V systemu przyzywowego.
 
 ## Co poszło nie tak i co zmieniłem
 
@@ -99,7 +99,7 @@ Sala jest plikiem tekstowym: ściany, drzwi, stanowiska oraz każde gniazdo, opr
 | Napis "1:75" na arkuszach z czerwca | 18 m ma na papierze 304 mm, czyli skala to 1:59 | Test mierzy arkusz |
 | Dwa zwykłe gniazda w WC, choć mój własny tekst wymaga IP44 | Sprawdzenie porównuje rysunek z tekstem | Jedno gniazdo IP44 |
 | W tekście jest przycisk wezwania przy misce, na rysunku go nie ma | To samo sprawdzenie | Przycisk, linka i kasownik są w pliku |
-| Moja pierwsza droga do pokoju konsultacji w grudniu prowadziła przez przejście 0,70 m między biletomatem a planem dotykowym | Sprawdzenie szerokości przeszło, bo istniała inna droga. Zobaczyłem to na arkuszu | Test przechodzi po każdej narysowanej linii |
+| Pierwsza droga do pokoju konsultacji w grudniu prowadziła przez przejście 0,70 m między biletomatem a planem dotykowym | Sprawdzenie szerokości przeszło, bo istniała inna droga. Było to widać na arkuszu | Test przechodzi po każdej narysowanej linii |
 | Pierwszy zestaw opraw w grudniu dał 826 lx na najciemniejszym stanowisku | Tabela światła | Słabsze oprawy, 542 lx |
 
 ## Uruchomienie
@@ -129,8 +129,10 @@ Obraz 3D: `python tools/render.py still room.png 1280`, minuta albo dwie na dwó
 ## Ograniczenia
 
 - Liczby z przepisów i norm podaję z tekstu, który znam. Część to zwyczajowe wartości z poradników. Tabela mówi, które są które, a przed użyciem wszystkie trzeba porównać z obowiązującymi dokumentami.
-- Światło liczę prosto: prawo cosinusa, jedna średnia wartość dla odbić, bez olśnienia. Meble nie rzucają cienia w tych liczbach. Prawdziwy projekt potrzebuje plików konkretnych opraw.
-- Moce są założone. Zwarć, impedancji pętli zwarcia i selektywności nie policzyłem.
+- Światło jest policzone prosto: prawo cosinusa, jedna średnia wartość dla odbić, bez olśnienia. Meble nie rzucają cienia w tych liczbach. Prawdziwy projekt potrzebuje plików konkretnych opraw.
+- Ścieżka dotykowa nie prowadzi do biletomatu ani do pokoju konsultacji: osoba niewidoma dostaje numer od pracownika albo potrzebuje biletomatu z głosem.
+- Drzwi przesuwne to jedyne wyjście. Muszą zostać otwarte przy braku zasilania i otworzyć się także na sygnał pożaru, do uzgodnienia z rzeczoznawcą ppoż.
+- Moce są założone. Zwarcia, impedancja pętli zwarcia i selektywność nie są policzone.
 - Stal w podłodze zmienia pole pętli. Nie ma jej w obliczeniach, pokazałby ją dopiero pomiar.
 - Nikt, kto używa wózka, białej laski albo aparatu słuchowego, nie wypróbował tego projektu. To musi się stać przed każdym prawdziwym projektem.
 

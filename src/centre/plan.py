@@ -3,12 +3,12 @@ from __future__ import annotations
 
 import math
 
-from .model import FACING, WALL, Design, Rect
+from .model import FACING, WALL, Design, Device, Rect
 from .svg import GREY, INK, Svg, n
 
 TEAL, RED, BLUE, AMBER, GREEN, PURPLE = "#007a7a", "#c62828", "#1450b4", "#b56a00", "#1b7f3b", "#6a3fa0"
 COLOUR = {"G": BLUE, "GW": BLUE, "GF": BLUE, "IP": BLUE, "GK": BLUE, "GD": BLUE, "RG": INK, "S": AMBER, "C": AMBER, "PR": RED, "LC": RED, "RS": RED, "LA": RED, "CP": RED,
-          "VD": PURPLE, "OD": PURPLE, "EZ": PURPLE, "M": PURPLE, "ZS": PURPLE, "LP": TEAL}
+          "VD": PURPLE, "OD": PURPLE, "EZ": PURPLE, "M": PURPLE, "ZS": PURPLE, "LP": TEAL, "BT": BLUE}
 
 
 class Plan:
@@ -98,6 +98,11 @@ class Plan:
                 for i in range(1, m):
                     u = r.x0 + (r.x1 - r.x0) * i / m
                     s.line([(self.x(u), self.y(r.y0)), (self.x(u), self.y(r.y1))], stroke=colour, sw=0.1)
+            if "faces" in q:                                 # a line on the side to which it looks
+                nx, ny = FACING[q["faces"]]
+                cx, cy = r.centre
+                ax, ay = cx + nx * (r.x1 - r.x0) / 2, cy + ny * (r.y1 - r.y0) / 2
+                s.line(self.pts([(ax - ny * 0.15, ay - nx * 0.15), (ax + ny * 0.15, ay + nx * 0.15)]), stroke=BLUE, sw=0.9)
             if q["id"] == "table":
                 for x, y in ((r.x0 + 0.4, r.y1 + 0.35), (r.x1 - 0.4, r.y1 + 0.35), (r.x1 + 0.4, (r.y0 + r.y1) / 2)):
                     s.circle(self.x(x), self.y(y), 0.23 * k, fill="#ffffff", stroke=colour, sw=sw)
@@ -182,16 +187,17 @@ class Plan:
         for q in self.d.devices:
             if q.type not in types:
                 continue
-            dx, dy = self._away(q.x, q.y) if self.d.name != "june" else (0, 0)
+            dx, dy = self._away(q) if self.d.name != "june" else (0, 0)
             far = 0.24
             if q.type == "VD" and self.d.name != "june":     # the only device outside
                 dy, far = -1, 0.55
             x, y = q.x + dx * far, q.y + dy * far
             if dx or dy:
                 self.s.line(self.pts([(q.x, q.y), (x, y)]), stroke=COLOUR[q.type], sw=0.3)
-            self.symbol(q.type, x, y, COLOUR[q.type], square=q.type in ("RG", "CP", "ZS", "GF", "GK", "GD", "VD", "EZ", "M", "LP"))
-            if heights and isinstance(q.h, float):
-                h = f"{q.h:.2f}" if self.lang == "en" else f"{q.h:.2f}".replace(".", ",")
+            self.symbol(q.type, x, y, COLOUR[q.type], square=q.type in ("RG", "CP", "ZS", "GF", "GK", "GD", "VD", "EZ", "M", "LP", "BT"))
+            if heights and q.h is not None and self.d.name != "june":
+                h = " - ".join(f"{v:.2f}" for v in (q.h if isinstance(q.h, tuple) else (q.h,)))
+                h = h if self.lang == "en" else h.replace(".", ",")
                 if dy < 0:
                     self.s.text(self.x(x), self.y(y) + 4.6, h, 1.9, fill=COLOUR[q.type], anchor="middle", halo="#ffffff")
                 elif dx < 0:
@@ -201,9 +207,9 @@ class Plan:
                 else:
                     self.s.text(self.x(x), self.y(y) - 2.7, h, 1.9, fill=COLOUR[q.type], anchor="middle", halo="#ffffff")
 
-    def _away(self, x: float, y: float) -> tuple[float, float]:
+    def _away(self, q: Device) -> tuple[float, float]:
         """Unit vector from the wall into the room, 0,0 for a device that stands free."""
-        d, e = self.d, 0.02
+        d, e, x, y = self.d, 0.02, q.x, q.y
         if x < e:
             return 1, 0
         if x > d.w - e:
@@ -214,11 +220,9 @@ class Plan:
             return 0, -1
         for name, r in d.rooms.items():
             if abs(y - r.y1) < e and r.x0 <= x <= r.x1:
-                inside = any(q.x == x and q.y == y and q.room == name for q in d.devices)
-                return (0, -1) if inside else (0, 1)
+                return (0, -1) if q.room == name else (0, 1)
             if name == "consult" and abs(x - r.x0) < e and y <= r.y1:
-                inside = any(q.x == x and q.y == y and q.type == "S" for q in d.devices)
-                return (1, 0) if inside else (-1, 0)
+                return (1, 0) if q.room == name else (-1, 0)
             if name in ("wc", "tech") and abs(x - r.x1) < e and y <= r.y1:
                 return -1, 0
         return 0, 0

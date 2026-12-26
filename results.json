@@ -178,7 +178,7 @@
     "ok": false
    },
    "december": {
-    "value": "0.95 - 1.10",
+    "value": "0.80 - 1.10",
     "ok": true
    }
   },
@@ -217,7 +217,7 @@
     "ok": false
    },
    "december": {
-    "value": 0.94,
+    "value": 3.08,
     "ok": true
    }
   },
@@ -493,6 +493,7 @@
    "breaker": "B10",
    "mm2": 1.5,
    "kind": "light",
+   "volt": 230,
    "points": 11,
    "power_w": 297,
    "length_m": 17.9,
@@ -508,6 +509,7 @@
    "breaker": "B10",
    "mm2": 1.5,
    "kind": "light",
+   "volt": 230,
    "points": 18,
    "power_w": 441,
    "length_m": 15.2,
@@ -523,6 +525,7 @@
    "breaker": "B10",
    "mm2": 1.5,
    "kind": "light",
+   "volt": 230,
    "points": 26,
    "power_w": 104,
    "length_m": 17.9,
@@ -538,6 +541,7 @@
    "breaker": "B16",
    "mm2": 2.5,
    "kind": "other",
+   "volt": 230,
    "points": 11,
    "power_w": 1550,
    "length_m": 22.6,
@@ -553,6 +557,7 @@
    "breaker": "B16",
    "mm2": 2.5,
    "kind": "other",
+   "volt": 230,
    "points": 4,
    "power_w": 1410,
    "length_m": 19.9,
@@ -568,6 +573,7 @@
    "breaker": "B16",
    "mm2": 2.5,
    "kind": "other",
+   "volt": 230,
    "points": 5,
    "power_w": 1500,
    "length_m": 16.1,
@@ -583,11 +589,12 @@
    "breaker": "B10",
    "mm2": 1.5,
    "kind": "other",
-   "points": 8,
+   "volt": 24,
+   "points": 9,
    "power_w": 40,
    "length_m": 18.7,
-   "current_a": 0.17,
-   "drop_percent": 0.03
+   "current_a": 1.67,
+   "drop_percent": 3.08
   },
   {
    "id": "F8",
@@ -598,6 +605,7 @@
    "breaker": "B16",
    "mm2": 2.5,
    "kind": "other",
+   "volt": 230,
    "points": 2,
    "power_w": 350,
    "length_m": 15.7,
@@ -613,15 +621,17 @@
    "breaker": "B16",
    "mm2": 2.5,
    "kind": "other",
-   "points": 5,
-   "power_w": 210,
+   "volt": 230,
+   "points": 4,
+   "power_w": 180,
    "length_m": 15.2,
-   "current_a": 0.91,
-   "drop_percent": 0.09
+   "current_a": 0.78,
+   "drop_percent": 0.07
   }
  ],
  "bill_of_materials": {
   "AW": 19,
+  "BT": 1,
   "C": 5,
   "CP": 1,
   "EW": 7,

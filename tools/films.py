@@ -235,7 +235,7 @@ def loop_film():
                 v = float(loop.db(loop.vertical_field(q, x, y, z, current)))
                 px, py = pic.xy(x, y - 1.15)
                 main_ = desk["accessible"]
-                tag(im, px, py, f"{v:+.0f} dB", "#c62828" if (not main_ and v > -20) or (main_ and abs(v) > 3) else "#1b7f3b", size=21)
+                tag(im, px, py, f"{v:+.0f} dB" if abs(v) >= .5 else "0 dB", "#c62828" if (not main_ and v > -20) or (main_ and abs(v) > 3) else "#1b7f3b", size=21)
                 a, b = pic.xy(x, y)
                 ImageDraw.Draw(im).ellipse([a - 8, b - 8, a + 8, b + 8], fill="#ffffff", outline="#101010", width=2)
             w = s.window(6 + 416 * m, 6, 412, 300, title, "wave", active=m == 1)

@@ -56,3 +56,32 @@ def test_nothing_overlaps_in_december():
         for b in things[i + 1 :]:
             inner = Rect(b.x0 + 0.001, b.y0 + 0.001, b.x1 - 0.001, b.y1 - 0.001)
             assert not a.overlaps(inner), (a, b)
+
+
+def test_wheelchair_in_front_of_the_ticket_machine():
+    """The screen looks to the way and a circle of 1.50 m in front of it touches nothing."""
+    from centre.model import FACING
+
+    d = load(DECEMBER)
+    m = next(f for f in d.furniture if f["id"] == "ticket machine")
+    nx, ny = FACING[m["faces"]]
+    x, y = (m["x0"] + m["x1"]) / 2 + nx * ((m["x1"] - m["x0"]) / 2 + 0.76), (m["y0"] + m["y1"]) / 2 + ny * ((m["y1"] - m["y0"]) / 2 + 0.76)
+    dist = ways.clearance(ways.floor_grid(d))
+    assert dist[int(y / ways.CELL), int(x / ways.CELL)] >= 0.75 - ways.CELL
+    screen = next(q for q in d.devices if q.type == "BT")
+    assert screen.control and screen.h == (0.80, 1.10) and (screen.x, screen.y) == (m["x0"], pytest.approx((m["y0"] + m["y1"]) / 2))
+
+
+def test_switches_of_small_rooms_are_beside_the_handle():
+    d = load(DECEMBER)
+    checked = 0
+    for q in d.devices:
+        if q.type not in ("S", "RS") or q.room == "hall":
+            continue
+        door = d.door(q.room)
+        along, across = (q.x, q.y) if door["wall"] == "h" else (q.y, q.x)
+        assert across == door["at"]
+        gap = along - door["to"] if door["hinge"] == "from" else door["from"] - along
+        assert 0.2 <= gap <= 0.6, q
+        checked += 1
+    assert checked == 2

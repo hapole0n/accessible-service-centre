@@ -21,7 +21,7 @@ SHEETS = [
 ]
 NAMES = {
     "G": ("double socket 230 V", "gniazdo podwójne 230 V"), "GW": ("socket for charging a wheelchair", "gniazdo do ładowania wózka"), "GF": ("socket block in the furniture, 230 V and RJ45", "kaseta meblowa 230 V i RJ45"),
-    "IP": ("socket IP44", "gniazdo IP44"), "GK": ("ticket machine", "biletomat"), "GD": ("display with the numbers", "wyświetlacz numerów"), "RG": ("distribution board", "rozdzielnica"),
+    "IP": ("socket IP44", "gniazdo IP44"), "GK": ("socket of the ticket machine", "gniazdo biletomatu"), "BT": ("ticket machine, touch screen", "biletomat, ekran dotykowy"), "GD": ("display with the numbers", "wyświetlacz numerów"), "RG": ("distribution board", "rozdzielnica"),
     "S": ("light scenes, buttons", "przyciski scen świetlnych"), "C": ("presence and light sensor", "czujnik obecności i światła"), "PR": ("call for help, button", "przycisk wezwania pomocy"),
     "LC": ("call for help, cord", "linka wezwania pomocy"), "RS": ("reset of the call", "kasownik wezwania"), "LA": ("light and sound of the call", "sygnał świetlny i dźwiękowy"), "CP": ("central unit of the call system", "centrala przyzywowa"),
     "VD": ("video panel outside", "panel wideo na zewnątrz"), "OD": ("button that opens the door", "przycisk otwierania drzwi"), "EZ": ("drive of the sliding door", "napęd drzwi przesuwnych"), "M": ("monitor of the video panel", "monitor wideodomofonu"),
@@ -79,7 +79,7 @@ class Sheet:
         return y + 7 + len(rows) * 7
 
     def codes(self, *types):
-        square = ("RG", "CP", "ZS", "GF", "GK", "GD", "VD", "EZ", "M", "LP")
+        square = ("RG", "CP", "ZS", "GF", "GK", "GD", "VD", "EZ", "M", "LP", "BT")
         from .plan import COLOUR
         return [(c, COLOUR[c], c in square, NAMES[c][self.lang == "pl"]) for c in types]
 
@@ -152,9 +152,9 @@ def sockets(d, lang):
     q.notes([q.t("The number beside a symbol is the height above the floor in metres.", "Liczba przy symbolu to wysokość nad podłogą w metrach."),
              q.t("Every wall socket hangs on a wall. In June one stood in the middle of the hall, 3 m from the nearest wall.", "Każde gniazdo ścienne jest na ścianie. W czerwcu jedno stało na środku sali, 3 m od najbliższej ściany."),
              q.t("Loads are assumed. Short circuit, loop impedance and selectivity are not calculated.", "Moce są założone. Zwarcia, impedancja pętli zwarcia i selektywność nie są policzone.")], y=100)
-    rows = [["", q.t("Circuit", "Obwód"), "RCBO 30 mA", "mm²", q.t("Points", "Punkty"), "W", "A", q.t("Length m", "Długość m"), q.t("Drop %", "Spadek %")]]
-    rows += [[r["id"], r["name"][lang == "pl"], r["breaker"], q.num(r["mm2"], 1), str(r["points"]), f"{r['power_w']:g}", q.num(r["current_a"], 1), q.num(r["length_m"], 1), q.num(r["drop_percent"])] for r in electric.circuit_table(d)]
-    q.table(34, 238, [10, 92, 24, 14, 16, 16, 14, 22, 20], rows, 2.5, 4.6)
+    rows = [["", q.t("Circuit", "Obwód"), "RCBO 30 mA", "mm²", q.t("Points", "Punkty"), "V", "W", "A", q.t("Length m", "Długość m"), q.t("Drop %", "Spadek %")]]
+    rows += [[r["id"], r["name"][lang == "pl"], r["breaker"], q.num(r["mm2"], 1), str(r["points"]), str(r["volt"]), f"{r['power_w']:g}", q.num(r["current_a"], 1), q.num(r["length_m"], 1), q.num(r["drop_percent"])] for r in electric.circuit_table(d)]
+    q.table(34, 238, [10, 88, 24, 14, 16, 12, 16, 14, 22, 20], rows, 2.5, 4.6)
     return q
 
 
@@ -237,13 +237,14 @@ def help_sheet(d, lang):
     p.furniture("#9aa0a7")
     p.signs()
     p.rooms()
-    p.devices("PR", "LC", "RS", "LA", "CP", "VD", "OD", "EZ", "M", "ZS", "LP")
-    end = q.legend([*q.codes("PR", "LC", "RS", "LA", "CP", "VD", "OD", "EZ", "M", "ZS", "LP"), ("-", TEAL, 0, q.t("wire of the loop, in the floor", "przewód pętli, w podłodze"))])
+    p.devices("PR", "LC", "RS", "LA", "CP", "VD", "OD", "EZ", "M", "ZS", "LP", "BT")
+    end = q.legend([*q.codes("PR", "LC", "RS", "LA", "CP", "VD", "OD", "EZ", "M", "ZS", "LP", "BT"), ("-", TEAL, 0, q.t("wire of the loop, in the floor", "przewód pętli, w podłodze"))])
     v = checks.loop_levels(d)
     q.notes([q.t("The cord in the toilet ends 0.10 m above the floor: a person who has fallen reaches it.", "Linka w WC kończy się 0,10 m nad podłogą: sięgnie do niej osoba, która upadła."),
              q.t("The call is shown above the door of the toilet and on the wall beside the desks, with light and sound.", "Wezwanie widać nad drzwiami WC i na ścianie obok stanowisk, światło i dźwięk."),
              q.t(f"Loop: 2 turns, {v['current']:.1f} A give 0.4 A/m at a head 1.20 m above the floor.", f"Pętla: 2 zwoje, {v['current']:.1f} A daje 0,4 A/m przy głowie 1,20 m nad podłogą.".replace("1.5 A", "1,5 A")),
-             q.t("Call system and door have a buffered supply.", "System przyzywowy i drzwi mają zasilanie buforowe.")], y=end + 8)
+             q.t("The call system runs on the buffered 24 V supply ZS, the drive of the door has its own battery.", "System przyzywowy ma zasilacz buforowy ZS 24 V, napęd drzwi ma własny akumulator."),
+             q.t("The screen of the ticket machine looks to the way, a circle of 1.50 m is free in front of it.", "Ekran biletomatu patrzy na drogę, przed nim jest wolne pole 1,50 m.")], y=end + 8)
     rows = [[q.t("Sign", "Tablica"), q.t("Letter mm", "Litera mm"), q.t("Read from m", "Odległość m"), q.t("Eyesight needed", "Potrzebna ostrość"), q.t("Contrast", "Kontrast")]]
     from . import signs
     for z in d.raw["signs"]:
@@ -278,8 +279,8 @@ def walls(d, lang):
     s.line([(18, 201), (28, 201)], stroke=TEAL, sw=0.3, dash="1 0.7")
     s.text(31, 202, t("upper reach of a person in a wheelchair, drawn from the shoulder with an arm of 0.55 to 0.75 m, sketch", "górny zasięg osoby na wózku, narysowany od ramienia, ręka 0,55 do 0,75 m, szkic"), 2.8)
     q.table(18, 214, [18, 78, 30, 36], [[t("Code", "Kod"), t("Device", "Urządzenie"), t("Height m", "Wysokość m"), t("Pressed by hand", "Naciskane")]]
-            + [[c, NAMES[c][lang == "pl"], hs, t("yes", "tak") if ctl else t("no", "nie")] for c, hs, ctl in heights(d, lang)[:14]], 2.5, 4.6)
-    q.table(184, 214, [18, 78, 30, 0.1], [[t("Code", "Kod"), t("Device", "Urządzenie"), t("Height m", "Wysokość m"), ""]] + [[c, NAMES[c][lang == "pl"], hs, ""] for c, hs, ctl in heights(d, lang)[14:]], 2.5, 4.6)
+            + [[c, NAMES[c][lang == "pl"], hs, t("yes", "tak") if ctl else t("no", "nie")] for c, hs, ctl in heights(d, lang)[:15]], 2.5, 4.6)
+    q.table(184, 214, [18, 78, 30, 0.1], [[t("Code", "Kod"), t("Device", "Urządzenie"), t("Height m", "Wysokość m"), ""]] + [[c, NAMES[c][lang == "pl"], hs, ""] for c, hs, ctl in heights(d, lang)[15:]], 2.5, 4.6)
     return q
 
 
@@ -289,7 +290,7 @@ def heights(d: Design, lang: str) -> list[tuple[str, str, bool]]:
         got.setdefault(v.type, []).append(v)
     out = []
     for c, vs in got.items():
-        hs = sorted({v.h for v in vs})
+        hs = sorted({h for v in vs for h in (v.h if isinstance(v.h, tuple) else (v.h,))})
         s = f"{hs[0]:.2f}" if len(hs) == 1 else f"{hs[0]:.2f} - {hs[-1]:.2f}"
         out.append((c, s if lang == "en" else s.replace(".", ","), any(v.control for v in vs)))
     return sorted(out, key=lambda r: (not r[2], r[0]))
@@ -323,7 +324,7 @@ def board(d, lang):
         s.line([(x, y0 + 34), (x, y0 + 78)], sw=0.45)
         s.text(x + 2, y0 + 44, f"3 x {q.num(r['mm2'], 1)} mm²", 2.6)
         s.text(x + 2, y0 + 49, f"{q.num(r['length_m'], 1)} m", 2.6)
-        s.text(x + 2, y0 + 54, f"{r['power_w']:g} W", 2.6)
+        s.text(x + 2, y0 + 54, f"{r['power_w']:g} W, {r['volt']} V", 2.6)
         s.text(x + 2, y0 + 59, f"{q.num(r['current_a'], 1)} A", 2.6)
         s.text(x + 2, y0 + 64, f"{q.num(r['drop_percent'])} %", 2.6, True, c)
         s.line([(x - 2, y0 + 75), (x, y0 + 78), (x + 2, y0 + 75)], sw=0.45)
@@ -332,6 +333,7 @@ def board(d, lang):
     q.notes([t("Same board as in June, with two circuits more: the ticket machine with the display, and the door with the video panel.", "Ta sama rozdzielnica co w czerwcu, dwa obwody więcej: biletomat z wyświetlaczem oraz drzwi z panelem wideo."),
              t("The phases are only distributed in turn. A power balance with real devices has to follow.", "Fazy są tylko rozdzielone po kolei. Potrzebny jest bilans mocy z prawdziwymi urządzeniami."),
              t("Voltage drop with the whole load at the far end of the longest cable, copper 56 m/(ohm mm²).", "Spadek napięcia z całym obciążeniem na końcu najdłuższego przewodu, miedź 56 m/(om mm²)."),
+             t("F7: RCBO B10 on the 230 V side of the supply ZS, length, current and drop on the 24 V side.", "F7: RCBO B10 po stronie 230 V zasilacza ZS, długość, prąd i spadek po stronie 24 V."),
              t("Not calculated: short circuit, impedance of the fault loop, selectivity, grouping of cables.", "Nie policzone: zwarcia, impedancja pętli zwarcia, selektywność, układanie przewodów w wiązkach.")], x=24, y=190, width=95)
     total = sum(r["power_w"] for r in rows)
     s.text(24, 245, t(f"Sum of the assumed loads: {total:g} W", f"Suma założonych mocy: {total:g} W"), 3, True)

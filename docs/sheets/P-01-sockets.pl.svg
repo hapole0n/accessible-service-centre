@@ -96,6 +96,7 @@
 <path d="M254.67 60 L254.67 53.33" fill="none" stroke="#9aa0a7" stroke-width="0.1"/>
 <rect x="171.33" y="181.33" width="9.33" height="5.33" fill="#ffffff" stroke="#9aa0a7" stroke-width="0.16"/>
 <rect x="172.67" y="166.67" width="6.67" height="5.33" fill="#ffffff" stroke="#9aa0a7" stroke-width="0.16"/>
+<path d="M172.67 167.33 L172.67 171.33" fill="none" stroke="#1450b4" stroke-width="0.9"/>
 <rect x="234" y="177.33" width="21.33" height="12" fill="#ffffff" stroke="#9aa0a7" stroke-width="0.16"/>
 <circle cx="239.33" cy="172.67" r="3.07" fill="#ffffff" stroke="#9aa0a7" stroke-width="0.16"/>
 <circle cx="250" cy="172.67" r="3.07" fill="#ffffff" stroke="#9aa0a7" stroke-width="0.16"/>
@@ -207,7 +208,7 @@
 <text x="333" y="64.9" font-size="2.7" fill="#1f2328">gniazdo IP44</text>
 <rect x="323.8" y="68.9" width="4.4" height="4.2" fill="#ffffff" stroke="#1450b4" stroke-width="0.35"/>
 <text x="326" y="71.75" font-size="2" fill="#1450b4" font-weight="bold" text-anchor="middle">GK</text>
-<text x="333" y="71.9" font-size="2.7" fill="#1f2328">biletomat</text>
+<text x="333" y="71.9" font-size="2.7" fill="#1f2328">gniazdo biletomatu</text>
 <rect x="323.8" y="75.9" width="4.4" height="4.2" fill="#ffffff" stroke="#1450b4" stroke-width="0.35"/>
 <text x="326" y="78.75" font-size="2" fill="#1450b4" font-weight="bold" text-anchor="middle">GD</text>
 <text x="333" y="78.9" font-size="2.7" fill="#1f2328">wyświetlacz numerów</text>
@@ -225,105 +226,115 @@
 <rect x="322" y="127.7" width="1.1" height="1.1" fill="#007a7a"/>
 <text x="325" y="129.3" font-size="2.7" fill="#1f2328">Moce są założone. Zwarcia, impedancja pętli</text>
 <text x="325" y="133.4" font-size="2.7" fill="#1f2328">zwarcia i selektywność nie są policzone.</text>
-<rect x="34" y="234.7" width="228" height="4.6" fill="#e7efef"/>
+<rect x="34" y="234.7" width="236" height="4.6" fill="#e7efef"/>
 <text x="35" y="238" font-size="2.5" fill="#1f2328" font-weight="bold"></text>
 <text x="45" y="238" font-size="2.5" fill="#1f2328" font-weight="bold">Obwód</text>
-<text x="137" y="238" font-size="2.5" fill="#1f2328" font-weight="bold">RCBO 30 mA</text>
-<text x="161" y="238" font-size="2.5" fill="#1f2328" font-weight="bold">mm²</text>
-<text x="175" y="238" font-size="2.5" fill="#1f2328" font-weight="bold">Punkty</text>
-<text x="191" y="238" font-size="2.5" fill="#1f2328" font-weight="bold">W</text>
-<text x="207" y="238" font-size="2.5" fill="#1f2328" font-weight="bold">A</text>
-<text x="221" y="238" font-size="2.5" fill="#1f2328" font-weight="bold">Długość m</text>
-<text x="243" y="238" font-size="2.5" fill="#1f2328" font-weight="bold">Spadek %</text>
-<path d="M34 239.3 L262 239.3" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
+<text x="133" y="238" font-size="2.5" fill="#1f2328" font-weight="bold">RCBO 30 mA</text>
+<text x="157" y="238" font-size="2.5" fill="#1f2328" font-weight="bold">mm²</text>
+<text x="171" y="238" font-size="2.5" fill="#1f2328" font-weight="bold">Punkty</text>
+<text x="187" y="238" font-size="2.5" fill="#1f2328" font-weight="bold">V</text>
+<text x="199" y="238" font-size="2.5" fill="#1f2328" font-weight="bold">W</text>
+<text x="215" y="238" font-size="2.5" fill="#1f2328" font-weight="bold">A</text>
+<text x="229" y="238" font-size="2.5" fill="#1f2328" font-weight="bold">Długość m</text>
+<text x="251" y="238" font-size="2.5" fill="#1f2328" font-weight="bold">Spadek %</text>
+<path d="M34 239.3 L270 239.3" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
 <text x="35" y="242.6" font-size="2.5" fill="#1f2328">F1</text>
 <text x="45" y="242.6" font-size="2.5" fill="#1f2328">oświetlenie stanowisk i konsultacji</text>
-<text x="137" y="242.6" font-size="2.5" fill="#1f2328">B10</text>
-<text x="161" y="242.6" font-size="2.5" fill="#1f2328">1,5</text>
-<text x="175" y="242.6" font-size="2.5" fill="#1f2328">11</text>
-<text x="191" y="242.6" font-size="2.5" fill="#1f2328">297</text>
-<text x="207" y="242.6" font-size="2.5" fill="#1f2328">1,3</text>
-<text x="221" y="242.6" font-size="2.5" fill="#1f2328">17,9</text>
-<text x="243" y="242.6" font-size="2.5" fill="#1f2328">0,24</text>
-<path d="M34 243.9 L262 243.9" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
+<text x="133" y="242.6" font-size="2.5" fill="#1f2328">B10</text>
+<text x="157" y="242.6" font-size="2.5" fill="#1f2328">1,5</text>
+<text x="171" y="242.6" font-size="2.5" fill="#1f2328">11</text>
+<text x="187" y="242.6" font-size="2.5" fill="#1f2328">230</text>
+<text x="199" y="242.6" font-size="2.5" fill="#1f2328">297</text>
+<text x="215" y="242.6" font-size="2.5" fill="#1f2328">1,3</text>
+<text x="229" y="242.6" font-size="2.5" fill="#1f2328">17,9</text>
+<text x="251" y="242.6" font-size="2.5" fill="#1f2328">0,24</text>
+<path d="M34 243.9 L270 243.9" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
 <text x="35" y="247.2" font-size="2.5" fill="#1f2328">F2</text>
 <text x="45" y="247.2" font-size="2.5" fill="#1f2328">oświetlenie sali i WC</text>
-<text x="137" y="247.2" font-size="2.5" fill="#1f2328">B10</text>
-<text x="161" y="247.2" font-size="2.5" fill="#1f2328">1,5</text>
-<text x="175" y="247.2" font-size="2.5" fill="#1f2328">18</text>
-<text x="191" y="247.2" font-size="2.5" fill="#1f2328">441</text>
-<text x="207" y="247.2" font-size="2.5" fill="#1f2328">1,9</text>
-<text x="221" y="247.2" font-size="2.5" fill="#1f2328">15,2</text>
-<text x="243" y="247.2" font-size="2.5" fill="#1f2328">0,30</text>
-<path d="M34 248.5 L262 248.5" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
+<text x="133" y="247.2" font-size="2.5" fill="#1f2328">B10</text>
+<text x="157" y="247.2" font-size="2.5" fill="#1f2328">1,5</text>
+<text x="171" y="247.2" font-size="2.5" fill="#1f2328">18</text>
+<text x="187" y="247.2" font-size="2.5" fill="#1f2328">230</text>
+<text x="199" y="247.2" font-size="2.5" fill="#1f2328">441</text>
+<text x="215" y="247.2" font-size="2.5" fill="#1f2328">1,9</text>
+<text x="229" y="247.2" font-size="2.5" fill="#1f2328">15,2</text>
+<text x="251" y="247.2" font-size="2.5" fill="#1f2328">0,30</text>
+<path d="M34 248.5 L270 248.5" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
 <text x="35" y="251.8" font-size="2.5" fill="#1f2328">F3</text>
 <text x="45" y="251.8" font-size="2.5" fill="#1f2328">oświetlenie awaryjne i znaki</text>
-<text x="137" y="251.8" font-size="2.5" fill="#1f2328">B10</text>
-<text x="161" y="251.8" font-size="2.5" fill="#1f2328">1,5</text>
-<text x="175" y="251.8" font-size="2.5" fill="#1f2328">26</text>
-<text x="191" y="251.8" font-size="2.5" fill="#1f2328">104</text>
-<text x="207" y="251.8" font-size="2.5" fill="#1f2328">0,5</text>
-<text x="221" y="251.8" font-size="2.5" fill="#1f2328">17,9</text>
-<text x="243" y="251.8" font-size="2.5" fill="#1f2328">0,08</text>
-<path d="M34 253.1 L262 253.1" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
+<text x="133" y="251.8" font-size="2.5" fill="#1f2328">B10</text>
+<text x="157" y="251.8" font-size="2.5" fill="#1f2328">1,5</text>
+<text x="171" y="251.8" font-size="2.5" fill="#1f2328">26</text>
+<text x="187" y="251.8" font-size="2.5" fill="#1f2328">230</text>
+<text x="199" y="251.8" font-size="2.5" fill="#1f2328">104</text>
+<text x="215" y="251.8" font-size="2.5" fill="#1f2328">0,5</text>
+<text x="229" y="251.8" font-size="2.5" fill="#1f2328">17,9</text>
+<text x="251" y="251.8" font-size="2.5" fill="#1f2328">0,08</text>
+<path d="M34 253.1 L270 253.1" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
 <text x="35" y="256.4" font-size="2.5" fill="#1f2328">F4</text>
 <text x="45" y="256.4" font-size="2.5" fill="#1f2328">gniazda w sali</text>
-<text x="137" y="256.4" font-size="2.5" fill="#1f2328">B16</text>
-<text x="161" y="256.4" font-size="2.5" fill="#1f2328">2,5</text>
-<text x="175" y="256.4" font-size="2.5" fill="#1f2328">11</text>
-<text x="191" y="256.4" font-size="2.5" fill="#1f2328">1550</text>
-<text x="207" y="256.4" font-size="2.5" fill="#1f2328">6,7</text>
-<text x="221" y="256.4" font-size="2.5" fill="#1f2328">22,6</text>
-<text x="243" y="256.4" font-size="2.5" fill="#1f2328">0,94</text>
-<path d="M34 257.7 L262 257.7" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
+<text x="133" y="256.4" font-size="2.5" fill="#1f2328">B16</text>
+<text x="157" y="256.4" font-size="2.5" fill="#1f2328">2,5</text>
+<text x="171" y="256.4" font-size="2.5" fill="#1f2328">11</text>
+<text x="187" y="256.4" font-size="2.5" fill="#1f2328">230</text>
+<text x="199" y="256.4" font-size="2.5" fill="#1f2328">1550</text>
+<text x="215" y="256.4" font-size="2.5" fill="#1f2328">6,7</text>
+<text x="229" y="256.4" font-size="2.5" fill="#1f2328">22,6</text>
+<text x="251" y="256.4" font-size="2.5" fill="#1f2328">0,94</text>
+<path d="M34 257.7 L270 257.7" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
 <text x="35" y="261" font-size="2.5" fill="#1f2328">F5</text>
 <text x="45" y="261" font-size="2.5" fill="#1f2328">stanowiska i wzmacniacz pętli</text>
-<text x="137" y="261" font-size="2.5" fill="#1f2328">B16</text>
-<text x="161" y="261" font-size="2.5" fill="#1f2328">2,5</text>
-<text x="175" y="261" font-size="2.5" fill="#1f2328">4</text>
-<text x="191" y="261" font-size="2.5" fill="#1f2328">1410</text>
-<text x="207" y="261" font-size="2.5" fill="#1f2328">6,1</text>
-<text x="221" y="261" font-size="2.5" fill="#1f2328">19,9</text>
-<text x="243" y="261" font-size="2.5" fill="#1f2328">0,76</text>
-<path d="M34 262.3 L262 262.3" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
+<text x="133" y="261" font-size="2.5" fill="#1f2328">B16</text>
+<text x="157" y="261" font-size="2.5" fill="#1f2328">2,5</text>
+<text x="171" y="261" font-size="2.5" fill="#1f2328">4</text>
+<text x="187" y="261" font-size="2.5" fill="#1f2328">230</text>
+<text x="199" y="261" font-size="2.5" fill="#1f2328">1410</text>
+<text x="215" y="261" font-size="2.5" fill="#1f2328">6,1</text>
+<text x="229" y="261" font-size="2.5" fill="#1f2328">19,9</text>
+<text x="251" y="261" font-size="2.5" fill="#1f2328">0,76</text>
+<path d="M34 262.3 L270 262.3" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
 <text x="35" y="265.6" font-size="2.5" fill="#1f2328">F6</text>
 <text x="45" y="265.6" font-size="2.5" fill="#1f2328">gniazda w pomieszczeniach</text>
-<text x="137" y="265.6" font-size="2.5" fill="#1f2328">B16</text>
-<text x="161" y="265.6" font-size="2.5" fill="#1f2328">2,5</text>
-<text x="175" y="265.6" font-size="2.5" fill="#1f2328">5</text>
-<text x="191" y="265.6" font-size="2.5" fill="#1f2328">1500</text>
-<text x="207" y="265.6" font-size="2.5" fill="#1f2328">6,5</text>
-<text x="221" y="265.6" font-size="2.5" fill="#1f2328">16,1</text>
-<text x="243" y="265.6" font-size="2.5" fill="#1f2328">0,65</text>
-<path d="M34 266.9 L262 266.9" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
+<text x="133" y="265.6" font-size="2.5" fill="#1f2328">B16</text>
+<text x="157" y="265.6" font-size="2.5" fill="#1f2328">2,5</text>
+<text x="171" y="265.6" font-size="2.5" fill="#1f2328">5</text>
+<text x="187" y="265.6" font-size="2.5" fill="#1f2328">230</text>
+<text x="199" y="265.6" font-size="2.5" fill="#1f2328">1500</text>
+<text x="215" y="265.6" font-size="2.5" fill="#1f2328">6,5</text>
+<text x="229" y="265.6" font-size="2.5" fill="#1f2328">16,1</text>
+<text x="251" y="265.6" font-size="2.5" fill="#1f2328">0,65</text>
+<path d="M34 266.9 L270 266.9" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
 <text x="35" y="270.2" font-size="2.5" fill="#1f2328">F7</text>
 <text x="45" y="270.2" font-size="2.5" fill="#1f2328">system przyzywowy 24 V</text>
-<text x="137" y="270.2" font-size="2.5" fill="#1f2328">B10</text>
-<text x="161" y="270.2" font-size="2.5" fill="#1f2328">1,5</text>
-<text x="175" y="270.2" font-size="2.5" fill="#1f2328">8</text>
-<text x="191" y="270.2" font-size="2.5" fill="#1f2328">40</text>
-<text x="207" y="270.2" font-size="2.5" fill="#1f2328">0,2</text>
-<text x="221" y="270.2" font-size="2.5" fill="#1f2328">18,7</text>
-<text x="243" y="270.2" font-size="2.5" fill="#1f2328">0,03</text>
-<path d="M34 271.5 L262 271.5" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
+<text x="133" y="270.2" font-size="2.5" fill="#1f2328">B10</text>
+<text x="157" y="270.2" font-size="2.5" fill="#1f2328">1,5</text>
+<text x="171" y="270.2" font-size="2.5" fill="#1f2328">9</text>
+<text x="187" y="270.2" font-size="2.5" fill="#1f2328">24</text>
+<text x="199" y="270.2" font-size="2.5" fill="#1f2328">40</text>
+<text x="215" y="270.2" font-size="2.5" fill="#1f2328">1,7</text>
+<text x="229" y="270.2" font-size="2.5" fill="#1f2328">18,7</text>
+<text x="251" y="270.2" font-size="2.5" fill="#1f2328">3,08</text>
+<path d="M34 271.5 L270 271.5" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
 <text x="35" y="274.8" font-size="2.5" fill="#1f2328">F8</text>
 <text x="45" y="274.8" font-size="2.5" fill="#1f2328">biletomat i wyświetlacz</text>
-<text x="137" y="274.8" font-size="2.5" fill="#1f2328">B16</text>
-<text x="161" y="274.8" font-size="2.5" fill="#1f2328">2,5</text>
-<text x="175" y="274.8" font-size="2.5" fill="#1f2328">2</text>
-<text x="191" y="274.8" font-size="2.5" fill="#1f2328">350</text>
-<text x="207" y="274.8" font-size="2.5" fill="#1f2328">1,5</text>
-<text x="221" y="274.8" font-size="2.5" fill="#1f2328">15,7</text>
-<text x="243" y="274.8" font-size="2.5" fill="#1f2328">0,15</text>
-<path d="M34 276.1 L262 276.1" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
+<text x="133" y="274.8" font-size="2.5" fill="#1f2328">B16</text>
+<text x="157" y="274.8" font-size="2.5" fill="#1f2328">2,5</text>
+<text x="171" y="274.8" font-size="2.5" fill="#1f2328">2</text>
+<text x="187" y="274.8" font-size="2.5" fill="#1f2328">230</text>
+<text x="199" y="274.8" font-size="2.5" fill="#1f2328">350</text>
+<text x="215" y="274.8" font-size="2.5" fill="#1f2328">1,5</text>
+<text x="229" y="274.8" font-size="2.5" fill="#1f2328">15,7</text>
+<text x="251" y="274.8" font-size="2.5" fill="#1f2328">0,15</text>
+<path d="M34 276.1 L270 276.1" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
 <text x="35" y="279.4" font-size="2.5" fill="#1f2328">F9</text>
 <text x="45" y="279.4" font-size="2.5" fill="#1f2328">drzwi wejściowe i wideodomofon</text>
-<text x="137" y="279.4" font-size="2.5" fill="#1f2328">B16</text>
-<text x="161" y="279.4" font-size="2.5" fill="#1f2328">2,5</text>
-<text x="175" y="279.4" font-size="2.5" fill="#1f2328">5</text>
-<text x="191" y="279.4" font-size="2.5" fill="#1f2328">210</text>
-<text x="207" y="279.4" font-size="2.5" fill="#1f2328">0,9</text>
-<text x="221" y="279.4" font-size="2.5" fill="#1f2328">15,2</text>
-<text x="243" y="279.4" font-size="2.5" fill="#1f2328">0,09</text>
-<path d="M34 280.7 L262 280.7" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
+<text x="133" y="279.4" font-size="2.5" fill="#1f2328">B16</text>
+<text x="157" y="279.4" font-size="2.5" fill="#1f2328">2,5</text>
+<text x="171" y="279.4" font-size="2.5" fill="#1f2328">4</text>
+<text x="187" y="279.4" font-size="2.5" fill="#1f2328">230</text>
+<text x="199" y="279.4" font-size="2.5" fill="#1f2328">180</text>
+<text x="215" y="279.4" font-size="2.5" fill="#1f2328">0,8</text>
+<text x="229" y="279.4" font-size="2.5" fill="#1f2328">15,2</text>
+<text x="251" y="279.4" font-size="2.5" fill="#1f2328">0,07</text>
+<path d="M34 280.7 L270 280.7" fill="none" stroke="#c9cdd2" stroke-width="0.12"/>
 </svg>

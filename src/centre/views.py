@@ -97,20 +97,16 @@ class Wall:
         a, b = (x, y) if self.axis == "h" else (y, x)
         return a if abs(b - self.at) < 0.02 and self.lo <= a <= self.hi else None
 
-    def _faces_me(self, x: float, y: float) -> bool:
-        """Devices inside a small room are not visible from the hall."""
+    def _my_room(self) -> str:
+        """The room in which the viewer stands. What hangs on the other side of the wall is not visible."""
         fx, fy = FACING[self.look]
-        px, py = x - 0.15 * fx, y - 0.15 * fy
-        want = self.d.room_of((self.lo + self.hi) / 2 - 0.15 * fx, self.at - 0.15 * fy) if self.axis == "h" else self.d.room_of(self.at - 0.15 * fx, (self.lo + self.hi) / 2)
-        return self.d.room_of(px, py) == want
+        return self.d.room_of((self.lo + self.hi) / 2 - 0.15 * fx, self.at - 0.15 * fy) if self.axis == "h" else self.d.room_of(self.at - 0.15 * fx, (self.lo + self.hi) / 2)
 
     def _devices(self):
         s = self.s
         for q in self.d.devices:
             a = self._on(q.x, q.y)
-            if a is None or q.type == "VD" or (q.room == "wc" and self.lo > 3.9) or (q.type == "RS" and self.look != "up") or (q.type == "LA" and self.look == "up"):
-                continue
-            if q.type in ("RS",) and not self._faces_me(q.x, q.y):
+            if a is None or q.type == "VD" or q.room != self._my_room():
                 continue
             c = COLOUR[q.type]
             s.rect(self.u(a) - 1.5, self.z(q.h) - 1.5, 3, 3, fill="#ffffff", stroke=c, sw=0.35, rx=0.3)

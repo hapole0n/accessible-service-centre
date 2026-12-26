@@ -44,10 +44,10 @@ def table(lang: str) -> str:
         out.append(f"| {c.pl if i else c.en} | {pretty(c.limit, lang)} {c.unit} | {checks.shown(a[c.id]['value'], c.unit, lang)}, {mark[0]} | {checks.shown(b[c.id]['value'], c.unit, lang)}, {mark[1]} | {c.change_pl if i else c.change_en} | {source_text(c.source, lang)} |")
     out += ["", ("`law`: Polish regulation, `standard`: European standard, `report`: promise of my report of June, `tbc`: usual value, to be checked in the standard, `own`: my own limit. "
                  "WT is the regulation on the technical conditions for buildings of 2002. I quote the numbers from the text I know: compare them with the version in force before you use them. "
-                 "June gave no luminous flux and no current of the loop. Its light is calculated with the lamps of December, its loop with the current that gives 0.4 A/m at the accessible desk.") if not i else
+                 "June gave no luminous flux and no current of the loop. Its light is calculated with the lamps of December, its loop with the current that gives 0.4 A/m at the accessible desk. June gave no size of the two wheelchair places either: the overlap is calculated with 0.90 x 1.40 m.") if not i else
             ("`prawo`: polski przepis, `norma`: norma europejska, `raport`: obietnica mojego sprawozdania z czerwca, `sprawdzić`: wartość zwyczajowa, do sprawdzenia w normie, `własna`: moja własna granica. "
              "WT to rozporządzenie o warunkach technicznych budynków z 2002 r. Podaję liczby z tekstu, który znam: przed użyciem trzeba je porównać z obowiązującą wersją. "
-             "W czerwcu nie podałem strumienia opraw ani prądu pętli. Światło z czerwca jest policzone z oprawami z grudnia, a pętla z prądem, który daje 0,4 A/m przy stanowisku dostępnym.")]
+             "W czerwcu nie podałem strumienia opraw ani prądu pętli. Światło z czerwca jest policzone z oprawami z grudnia, a pętla z prądem, który daje 0,4 A/m przy stanowisku dostępnym. Nie podałem też wymiarów dwóch miejsc dla wózków: zachodzenie na siebie jest policzone dla 0,90 x 1,40 m.")]
     return "\n".join(out).replace("\n\n\n", "\n\n") + "\n"
 
 

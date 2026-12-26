@@ -12,7 +12,7 @@ English | [Polski](README.pl.md)
 
 **This is a study design. It was not built, and it is not a project for a building permit.**
 
-In June 2026 I designed the electrical installations of a student service centre that everybody can use: in a wheelchair, blind, hard of hearing, short or simply tired. In December I wrote the same room down as data and let a program check it. The design of June passes 6 of 35 checks. The toilet for everybody has no door on any of my eight sheets. The corrected design passes 34, and the one that is left is described below.
+In June 2026 I designed the electrical installations of a student service centre that everybody can use: in a wheelchair, blind, hard of hearing, short or simply tired. In December the same room was written down as data and checked by a program. The design of June passes 6 of 35 checks. The toilet for everybody has no door on any of my eight sheets. The corrected design passes 34, and the one that is left is described below.
 
 The 3D film is calculated from the same file as the drawings, with the light of the lamps in the design. There is a capybara in the consultation room. It has an appointment.
 
@@ -68,7 +68,7 @@ In June I drew the loop as a frame around two desks. Its edge runs 5 cm from the
 
 Now the wire lies around the place of the visitor, 1.80 x 1.90 m, two turns. The program adds up the field of its four sides with the law of Biot and Savart. A current of 1.5 A gives 0.4 A/m at the head of a seated person. Within 0.3 m around the head the level stays within 1.1 dB, and at the next desk it is 31 dB lower. The tests compare the formula with the closed solution for the axis of a rectangle, with a sum of 4000 short pieces of wire per side and with the field of a dipole far away.
 
-**Not solved:** a standing person hears the loop 5.9 dB weaker, and EN 60118-4 allows 3 dB. A larger loop would be more even, but the neighbour would hear more. The desk is made for sitting, so I kept it and left the check red.
+**Not solved:** a standing person hears the loop 5.9 dB weaker, and EN 60118-4 allows 3 dB. A larger loop would be more even, but the neighbour would hear more. The desk is made for sitting, so the loop stays as it is and the check stays red.
 
 ## How it works
 
@@ -89,7 +89,7 @@ The room is a text file: walls, doors, desks, and every socket, lamp, button and
 - **Ways:** the floor is a grid of 2 cm. The program looks for the largest disc that can roll from the entrance to a place without touching anything.
 - **Exit signs:** a test stands in front of every sign, follows the arrow and has to come nearer to the door.
 - **Signs:** a letter is large enough when a person with a visual acuity of 0.1 can read it from its distance.
-- **Circuits:** length, current and voltage drop of nine circuits, at most 0.94 %.
+- **Circuits:** length, current and voltage drop of nine circuits, at most 3.1 %, in the 24 V circuit of the call system.
 
 ## What went wrong and what I changed
 
@@ -99,8 +99,8 @@ The room is a text file: walls, doors, desks, and every socket, lamp, button and
 | "1:75" on the sheets of June | 18 m are 304 mm on the paper, that is 1:59 | A test measures the sheet |
 | Two ordinary sockets in the toilet, my own text asks for IP44 | A check compares the drawing with the text | One socket IP44 |
 | The text has a call button beside the toilet bowl, the drawing does not | The same check | Button, cord and reset are in the file |
-| My first way to the consultation room in December led through a gap of 0.70 m, between the ticket machine and the tactile plan | The width check passed, because there was another way round. I saw it on the sheet | A test walks along every drawn line |
-| My first set of lamps in December gave 826 lx on the darkest desk | Table of the light | Weaker lamps, 542 lx |
+| The first way to the consultation room in December led through a gap of 0.70 m, between the ticket machine and the tactile plan | The width check passed, because there was another way round. It was visible on the sheet | A test walks along every drawn line |
+| The first set of lamps in December gave 826 lx on the darkest desk | Table of the light | Weaker lamps, 542 lx |
 
 ## Run it
 
@@ -130,6 +130,8 @@ The 3D picture: `python tools/render.py still room.png 1280`, a minute or two on
 
 - The numbers from the building regulations and standards are quoted from the text I know. Some are usual values from guides. The table says which is which, and all of them have to be compared with the documents in force before anybody uses them.
 - The light is a simple calculation: cosine law, one average value for reflections, no glare. Furniture makes no shadow on the numbers. A real project needs the files of real lamps.
+- The tactile line does not lead to the ticket machine or to the consultation room: a blind person gets a number from the clerk or needs a machine with speech.
+- The sliding door is the only way out. It has to stay open when the power fails and it also has to open on a fire alarm, to be checked with the fire officer.
 - Loads are assumed. Short circuit, impedance of the fault loop and selectivity are not calculated.
 - Steel in the floor changes the field of a loop. It is not in the calculation, only a measurement would show it.
 - Nobody who uses a wheelchair, a white cane or a hearing aid has tried this design. That has to come before any real project.

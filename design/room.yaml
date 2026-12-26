@@ -24,7 +24,7 @@ desks:
 furniture:
   - {id: cabinets, x0: 11.3, y0: 11.4, x1: 17.3, y1: 11.9, h: 1.10}
   - {id: tactile plan, x0: 10.3, y0: 1.9, x1: 11.0, y1: 2.3, h: 0.95}
-  - {id: ticket machine, x0: 10.4, y0: 3.0, x1: 10.9, y1: 3.4, h: 1.35}
+  - {id: ticket machine, x0: 10.4, y0: 3.0, x1: 10.9, y1: 3.4, h: 1.35, faces: left}      # the screen looks to the way
   - {id: table, x0: 15.0, y0: 1.7, x1: 16.6, y1: 2.6, h: 0.75}
 wc:
   bowl: {x0: 1.0, y0: 0.0, x1: 1.4, y1: 0.70}
@@ -80,27 +80,29 @@ signs:
 devices:
   - {type: G, circuit: F4, h: 0.45, load: 100, at: [[2.0, 12.0], [6.5, 12.0], [0.0, 7.6], [6.4, 3.0], [13.0, 2.9], [17.0, 4.0], [18.0, 9.0], [11.0, 12.0]]}
   - {type: GW, circuit: F4, h: 0.50, load: 250, at: [[6.6, 6.2], [6.6, 7.9], [6.6, 9.6]]}
-  - {type: G, circuit: F6, h: 0.45, load: 300, at: [[6.2, 0.0], [13.6, 0.0], [17.4, 0.0]]}
+  - {type: G, room: tech, circuit: F6, h: 0.45, load: 300, at: [[6.2, 0.0]]}
+  - {type: G, room: consult, circuit: F6, h: 0.45, load: 300, at: [[13.6, 0.0], [17.4, 0.0]]}
   - {type: GF, circuit: F6, h: 0.60, load: 300, at: [[15.8, 2.15]]}
   - {type: IP, room: wc, circuit: F6, h: 1.10, load: 300, at: [[4.0, 2.0]]}
   - {type: GF, circuit: F5, h: 0.60, load: 450, at: [[12.6, 7.5], [14.8, 7.5], [17.0, 7.5]]}
   - {type: GD, circuit: F8, h: 2.30, load: 150, at: [[4.0, 12.0]]}
   - {type: GK, circuit: F8, h: 0.30, load: 200, at: [[10.65, 3.2]]}
-  - {type: RG, h: 1.40, at: [[7.0, 1.6]]}
+  - {type: BT, control: true, h: [0.80, 1.10], at: [[10.4, 3.2]], on: furniture}
+  - {type: RG, room: tech, h: 1.40, at: [[7.0, 1.6]]}
   - {type: S, control: true, circuit: DALI, h: 1.05, at: [[10.7, 0.0], [18.0, 8.2]]}
-  - {type: S, control: true, circuit: DALI, h: 1.05, at: [[13.0, 0.6]]}
+  - {type: S, room: consult, control: true, circuit: DALI, h: 1.05, at: [[13.0, 2.45]]}
   - {type: C, circuit: DALI, h: 3.0, at: [[2.0, 2.0], [15.8, 3.0], [5.5, 2.2], [9.0, 2.2], [4.2, 7.0]]}
   - {type: PR, control: true, circuit: F7, h: 0.95, load: 2, at: [[12.95, 7.0], [16.6, 1.85]], on: furniture}
   - {type: PR, room: wc, control: true, circuit: F7, h: 0.95, load: 2, at: [[1.75, 0.0]]}
   - {type: LC, room: wc, circuit: F7, h: 0.10, load: 2, at: [[0.7, 0.35]]}
   - {type: RS, room: wc, control: true, circuit: F7, h: 1.05, load: 2, at: [[3.45, 3.0]]}
   - {type: LA, circuit: F7, h: 2.55, load: 5, at: [[2.675, 3.0], [18.0, 7.2]]}
-  - {type: CP, circuit: F7, h: 1.40, load: 20, at: [[7.0, 0.8]]}
+  - {type: CP, room: tech, circuit: F7, h: 1.40, load: 20, at: [[7.0, 0.8]]}
   - {type: VD, control: true, circuit: F9, h: 1.10, load: 10, at: [[7.55, 0.0]]}
   - {type: OD, control: true, circuit: F9, h: 1.05, load: 5, at: [[10.3, 0.0]]}
   - {type: EZ, circuit: F9, h: 2.35, load: 150, at: [[9.6, 0.0]]}
   - {type: M, control: true, circuit: F9, h: 1.05, load: 15, at: [[12.75, 7.5]], on: furniture}
-  - {type: ZS, circuit: F9, h: 1.60, load: 30, at: [[7.0, 0.4]]}
+  - {type: ZS, room: tech, circuit: F7, h: 1.60, load: 0, at: [[7.0, 0.4]]}
   - {type: LP, circuit: F5, h: 0.40, load: 60, at: [[11.5, 7.5]]}
 circuits:
   - {id: F1, name: [lighting of the desks and the consultation, oświetlenie stanowisk i konsultacji], breaker: B10, mm2: 1.5, kind: light, of: [L2]}
@@ -109,6 +111,6 @@ circuits:
   - {id: F4, name: [sockets of the hall, gniazda w sali], breaker: B16, mm2: 2.5, kind: other}
   - {id: F5, name: [desks and the loop amplifier, stanowiska i wzmacniacz pętli], breaker: B16, mm2: 2.5, kind: other}
   - {id: F6, name: [sockets of the small rooms, gniazda w pomieszczeniach], breaker: B16, mm2: 2.5, kind: other}
-  - {id: F7, name: [call system 24 V, system przyzywowy 24 V], breaker: B10, mm2: 1.5, kind: other}
+  - {id: F7, name: [call system 24 V, system przyzywowy 24 V], breaker: B10, mm2: 1.5, kind: other, volt: 24}      # B10 on the 230 V side of the supply ZS
   - {id: F8, name: [ticket machine and display, biletomat i wyświetlacz], breaker: B16, mm2: 2.5, kind: other}
   - {id: F9, name: [entrance door and video intercom, drzwi wejściowe i wideodomofon], breaker: B16, mm2: 2.5, kind: other}

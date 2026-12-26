@@ -1,4 +1,4 @@
-"""Length of the circuits and voltage drop. The whole load is put at the far end, so the result is on the safe side."""
+"""Length of the circuits, current and voltage drop, each with the voltage of the circuit. The whole load is put at the far end, so the result is on the safe side."""
 from __future__ import annotations
 
 from .model import Design
@@ -18,9 +18,10 @@ def circuit_table(design: Design) -> list[dict]:
             points += [(s["x"], s["y"], s["h"], 4) for s in design.raw["exit_signs"]]
         length = max(abs(x - board.x) + abs(y - board.y) + (ceiling - board.h) + (ceiling - h) for x, y, h, _ in points)
         power = sum(p[3] for p in points)
-        drop = 100 * 2 * power * length / (COPPER * c["mm2"] * 230.0**2)
-        rows.append({"id": c["id"], "name": c["name"], "breaker": c["breaker"], "mm2": c["mm2"], "kind": c["kind"], "points": len(points), "power_w": power,
-                     "length_m": round(length, 1), "current_a": round(power / 230, 2), "drop_percent": round(drop, 2)})
+        volt = c.get("volt", 230)
+        drop = 100 * 2 * power * length / (COPPER * c["mm2"] * volt**2)
+        rows.append({"id": c["id"], "name": c["name"], "breaker": c["breaker"], "mm2": c["mm2"], "kind": c["kind"], "volt": volt, "points": len(points), "power_w": power,
+                     "length_m": round(length, 1), "current_a": round(power / volt, 2), "drop_percent": round(drop, 2)})
     return rows
 
 

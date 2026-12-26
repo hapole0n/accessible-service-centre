@@ -207,7 +207,9 @@ def build(d: Design, visitor=None, door=0.0, call="A 47", loop_on=1.0) -> Scene:
             s.box(r.x0 + .1, r.y0 + .08, .95, r.x1 - .1, r.y1 - .08, .965, TEAL)
         elif q["id"] == "ticket machine":
             s.box(r.x0, r.y0, 0, r.x1, r.y1, q["h"], (.06, .12, .28))
-            s.box(r.x0 + .06, r.y0 - .012, .92, r.x1 - .06, r.y0, 1.25, (.6, .85, .9), glow=.6)
+            touch = next(v.h for v in d.devices if v.type == "BT")          # the screen looks to the way, on the side x0
+            s.box(r.x0 - .012, r.y0 + .05, touch[0], r.x0, r.y1 - .05, touch[1], (.6, .85, .9), glow=.6)
+            s.box(r.x0 - .008, r.y0 + .05, touch[1] + .06, r.x0, r.y1 - .05, touch[1] + .16, (.9, .62, .05), glow=.2)
         else:
             n = 8
             for i in range(n):
