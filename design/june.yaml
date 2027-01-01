@@ -1,0 +1,69 @@
+# The design of June 2026 exactly as sheets E-00 to T-02 show it, read from the drawings to 1 cm.
+# Coordinates in metres: x to the right, y up the sheet, 0,0 is the lower left corner. h is the height above the floor.
+# null means that the report says nothing about it.
+name: june
+room: {w: 18.0, d: 12.0, h: null}
+sheet_scale: {written: 75, plan_width_on_paper_mm: 304.0}
+rooms:
+  wc: {x0: 0, y0: 0, x1: 4, y1: 3}
+  tech: {x0: 4, y0: 0, x1: 7, y1: 3}
+  consult: {x0: 13, y0: 0, x1: 18, y1: 4}
+doors:
+  - {id: entrance, room: hall, wall: h, at: 0, from: 8.0, to: 10.0, clear: null, kind: opening}
+# 5 columns, 4 rows of seats, 0.70 x 0.28 m
+seats: {cols: [2.0, 3.1, 4.2, 5.3, 6.4], rows: [5.0, 6.0, 7.0, 8.0], w: 0.70, d: 0.28}
+wheelchair_spaces:
+  - {x: 7.5, y: 5.0, w: null, d: null}
+  - {x: 8.2, y: 5.0, w: null, d: null}
+desks:
+  - {id: A, x0: 11.8, y0: 7.0, x1: 13.1, y1: 7.6, h: null, accessible: false}
+  - {id: B, x0: 13.7, y0: 7.0, x1: 15.0, y1: 7.6, h: null, accessible: true, knee: null}
+  - {id: C, x0: 15.6, y0: 7.0, x1: 16.9, y1: 7.6, h: null, accessible: false}
+furniture:
+  - {id: back A, x0: 11.8, y0: 7.8, x1: 13.1, y1: 8.4, h: 0.74}
+  - {id: back B, x0: 13.7, y0: 7.8, x1: 15.0, y1: 8.4, h: 0.74}
+  - {id: back C, x0: 15.6, y0: 7.8, x1: 16.9, y1: 8.4, h: 0.74}
+wc: {bowl: null, basin: null}
+turning_circle: {x: 8.7, y: 5.7, r: 0.75}
+routes:
+  desk: [[9.0, 0.15], [9.0, 4.7], [12.0, 7.4]]
+  wc: [[9.0, 4.7], [2.0, 4.7], [2.0, 3.0]]
+escape_lines:
+  - [[2.0, 1.5], [5.0, 2.5], [9.0, 0.6]]
+  - [[8.0, 8.0], [8.0, 4.0], [9.0, 0.6]]
+  - [[9.0, 0.6], [13.0, 4.0], [16.0, 4.5]]
+loop: {x0: 13.6, y0: 6.4, x1: 16.4, y1: 8.6, z: 0.0, turns: 1, current: null, serves: B}
+luminaires:
+  - {type: L1, at: [[2.0, 9.8], [4.4, 9.8], [6.8, 9.8], [9.2, 9.8], [11.6, 9.8], [14.0, 9.8], [16.4, 9.8],
+                    [2.0, 6.0], [4.4, 6.0], [6.8, 6.0], [9.2, 6.0], [11.6, 6.0], [14.0, 6.0], [16.4, 6.0]]}
+  - {type: L2, at: [[12.1, 8.0], [14.0, 8.0], [15.9, 8.0]]}
+  - {type: L3, at: [[2.0, 1.4], [5.5, 1.4], [15.5, 2.4]]}
+  - {type: AW, at: [[1.5, 10.5], [5.0, 10.5], [8.5, 10.5], [12.0, 10.5], [15.5, 10.5], [1.5, 5.5], [5.0, 5.5], [8.5, 5.5],
+                    [12.0, 5.5], [15.5, 5.5], [15.5, 2.4], [2.0, 1.6], [5.5, 1.6], [9.0, 0.8]]}
+# June gave no luminous flux. The data of December are used for both designs, so that only the positions differ.
+luminaire_data_from: december
+exit_signs:
+  - {id: EW1, x: 13.0, y: 4.1, faces: up, arrow: right}
+  - {id: EW2, x: 17.0, y: 4.1, faces: up, arrow: right}
+  - {id: EW3, x: 1.0, y: 3.1, faces: up, arrow: left}
+  - {id: EW4, x: 8.0, y: 3.1, faces: up, arrow: down}
+  - {id: EW5, x: 3.5, y: 1.6, faces: left, arrow: left}
+  - {id: EW6, x: 9.0, y: 0.6, faces: up, arrow: up}
+signs: []
+devices:
+  - {type: G, h: 0.40, at: [[0.8, 3.4], [2.4, 3.4], [5.0, 3.4], [7.5, 3.4], [10.0, 3.4], [12.6, 3.4], [17.2, 4.4], [4.4, 0.7], [6.5, 0.7], [13.5, 0.7], [17.0, 0.7]]}
+  - {type: G, room: wc, h: 0.40, at: [[1.0, 0.7], [3.4, 0.7]]}
+  - {type: IP, room: wc, h: null, at: [[1.4, 1.8]]}
+  - {type: GF, h: null, at: [[11.5, 8.6], [13.4, 8.6], [15.3, 8.6], [14.5, 6.6]]}
+  - {type: RG, h: 1.40, at: [[5.8, 1.5]]}
+  - {type: S, control: true, h: [0.90, 1.20], at: [[8.2, 0.8], [10.0, 0.8]]}
+  - {type: C, h: null, at: [[3.7, 2.8], [15.7, 3.5]]}
+  - {type: PR, control: true, h: [0.90, 1.20], at: [[12.8, 7.7], [14.5, 6.6], [15.5, 2.6]]}
+  - {type: LC, room: wc, h: null, at: [[1.6, 1.5]]}
+  - {type: RS, room: wc, control: true, h: [0.90, 1.20], at: [[1.0, 2.2]]}
+  - {type: LA, h: null, at: [[3.9, 2.5]]}
+  - {type: CP, h: null, at: [[5.5, 1.4]]}
+  - {type: VD, control: true, h: 1.20, at: [[9.0, 0.1]]}
+  - {type: EZ, h: null, at: [[9.7, 0.15]]}
+  - {type: M, h: 1.30, at: [[12.5, 7.5]]}
+  - {type: ZS, h: null, at: [[5.5, 1.4]]}

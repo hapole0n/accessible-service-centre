@@ -1,0 +1,29 @@
+name: CI
+on:
+  push:
+  pull_request:
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+      - run: sudo apt-get update -q && sudo apt-get install -yq librsvg2-bin
+      - run: pip install -e ".[pictures,dev]"
+      - run: ruff check .
+      - run: pytest -q
+      - run: centre check
+      - run: centre dxf && centre report
+      - name: Ray tracer, small picture
+        run: python tools/render.py still build/room.png 320
+      - uses: actions/upload-artifact@v7
+        if: matrix.python == '3.13'
+        with:
+          name: drawings
+          path: build/
